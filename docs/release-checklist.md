@@ -1,0 +1,30 @@
+# Pre-release checklist
+
+## Verified
+
+- [x] Private repository created and source imported.
+- [x] 25 original R/Python sources verified against archive provenance manifest.
+- [x] 145 independent coefficient comparisons passed in the original local validation.
+- [x] Table generation retested: 290 assertions and 22 matching display CSVs.
+- [x] Group-matched design and final statistical decisions documented.
+- [x] No participant-level datasets, result tables or figures included in the source import.
+
+## Required before claiming complete reproducibility
+
+- [ ] Recover or reconstruct and verify the exact final plotting sources for psychiatric case Figure 1 and circumstances Figures 1 and 2.
+- [ ] Regenerate all nine selected figures and compare numerical encodings, intervals, labels and colour mappings against approved artwork.
+- [ ] Consolidate the transition from raw reconstruction to validated reporting tables without frozen intermediate results.
+- [ ] Lock the full R and Python environments and verify clean-checkout execution on an authorised machine.
+- [ ] Confirm that local validation and table wrappers execute successfully with the authorised inputs.
+- [ ] Resolve outstanding author queries and verify final manuscript/table/figure consistency.
+
+## Required before public archival release
+
+- [ ] Study-team sign-off on code ownership, author metadata and licence.
+- [ ] Ethics/consent and institutional data-sharing review.
+- [ ] Disclosure review of any aggregate outputs, small cells, graphics and all Git history.
+- [ ] Add approved citation metadata and licence.
+- [ ] Create a versioned release and, if approved, deposit code-only release in a persistent archive.
+- [ ] Insert stable code availability references in both manuscripts.
+
+Keep repository private until these conditions are reviewed. This checklist is not an indication that ethics clearance or public data sharing has been granted.

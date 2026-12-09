@@ -1,0 +1,32 @@
+# Computational validation record
+
+## Statistical validation
+
+Executed independently using R 4.6.1 and logistf 1.26.1 on macOS. The source records are retained in authorised local archives.
+
+| Comparison family | Checks | Passed | Recorded warnings |
+| --- | ---: | ---: | ---: |
+| Domain-specific psychiatric case models | 5 | 5 | 0 |
+| Circumstances: any-domain outcome | 18 | 18 | 0 |
+| Circumstances: exploratory domain outcomes | 90 | 90 | 0 |
+| Mutually adjusted psychiatric case models | 5 | 5 | 0 |
+| Four-domain psychiatric case sensitivity | 2 | 2 | 0 |
+| Four-domain circumstances sensitivity | 18 | 18 | 0 |
+| Final psychiatric case profile contrasts | 7 | 7 | 0 |
+| **Total** | **145** | **145** | **0** |
+
+The count represents coefficient comparisons, including repeated contrasts, not 145 independent fitted models. Numerical agreement covers the quantities tested in each script; absence of warnings does not establish absence of bias.
+
+Source evidence: Okeke_Stage6_Complete_R_Validation.zip (113), Okeke_Stage6_Addendum_R_Validation.zip (25), Okeke_Stage7_R_Validation.zip (7). See scripts/revalidate_local.sh to rerun locally. The original statistical validation is distinct from testing a fresh GitHub checkout.
+
+## Publication-table reproducibility
+
+9 December 2026: the recovered 09_prepare_tables.py was executed in a fresh local workspace with copies of the frozen base, validated reporting and final table-reference archives. All 290 assertions passed, four Word table collections were generated, and all 22 display CSVs matched the frozen references byte for byte. Word file binary identity was not tested (document metadata may differ). The table regeneration depends on previously prepared validated inputs; it does not establish complete raw-to-report automation.
+
+## Source integrity
+
+The initial 34-file source import was verified by comparing Git blob hashes with the original local package. All 34 matched. The 25 recovered R/Python scripts were independently checked against the SHA-256 provenance manifest; all Python sources passed syntax parsing. R execution was not repeated in the repository setup environment because R was unavailable.
+
+## Outstanding
+
+Three exact final figure-generation sources, a fully consolidated raw-data-to-validated-reporting step, full dependency locking, independent clean-checkout execution and study-team release approval. No restricted participant data or result tables are included here.

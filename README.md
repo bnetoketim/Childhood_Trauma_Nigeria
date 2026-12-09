@@ -1,31 +1,77 @@
-# Childhood trauma and childhood circumstances in southern Nigeria — reproducibility code
+# Childhood trauma and childhood circumstances in southern Nigeria
 
-Repository preparation for two independent publications derived from one hospital-based study. This code-only staging snapshot is not yet a fully tested release. Keep private during author review.
+**Research software and computational reproducibility repository**  
+Hospital-based clinical epidemiology study | Two independent manuscripts | Private pre-release
 
-## Reproduce the numerical validation locally
+This repository preserves the analytical source code and reproducibility documentation for two complementary investigations using the same clinical study sample. The original participant-level data are not distributed.
 
-The independently validated R environment was R 4.6.1 and logistf 1.26.1. Python analysis used Python 3.13.5, pandas 2.2.3, SciPy 1.17.0 and statsmodels 0.14.6. Other Python versions and exact environment locks remain to be recovered.
+## Research scope
 
-The original four analysis archives (containing sensitive or unpublished information) must be available in an authorised local directory, not in GitHub. Run:
+| Investigation | Analytical focus |
+| --- | --- |
+| Childhood trauma and psychiatric case status | Age- and sex-adjusted unconditional Firth logistic regression, domain-specific associations, cumulative trauma burden and sensitivity analyses |
+| Childhood family and community circumstances | Descriptive contrasts in the pooled clinical sample and age-, sex- and clinic-adjusted Firth regression, including exploratory domain-specific analyses |
 
-```sh
+The study comprised 168 adults (84 psychiatric cases and 84 screen-negative general outpatients). Groups were matched by age and sex; recorded IDs were assigned afterwards and are not individual recruitment pairs. The two manuscripts are independent scientific reports, not independent datasets.
+
+## Reproducibility at a glance
+
+| Component | Status |
+| --- | --- |
+| Original analytical sources | 25 scripts preserved with archive-level provenance and SHA-256 fingerprints |
+| Independent statistical validation | 145 coefficient checks passed; zero recorded warnings, including repeat checks |
+| Publication table audit | 290 assertions passed; 22 regenerated display CSVs byte-identical to frozen references |
+| Final figure source | Six of nine selected figure scripts recovered; three exact final plotting sources outstanding |
+| Fully automated raw-to-publication workflow | Not yet verified |
+| Data access, licence and permanent archive | Subject to study-team and institutional approval |
+
+See the [validation record](docs/validation-record.md) and [release checklist](docs/release-checklist.md) for the distinction between verified results and pending repository work.
+
+## Getting started
+
+Clone the private repository using your authorised GitHub account:
+
+```bash
+git clone https://github.com/bnetoketim/Childhood_Trauma_Nigeria.git
+cd Childhood_Trauma_Nigeria
 python3 scripts/check_code.py
-bash scripts/revalidate_local.sh "$HOME/Downloads" "$HOME/Documents/Dr_Okeke/R_analysis/GitHub_validation_run_01"
 ```
 
-This runner extracts the four original packages to a new private workspace and reruns the three independent R validation scripts, checking 113, 25 and 7 coefficient contrasts. It compares to the frozen reference calculations and does not overwrite existing outputs. It is a numerical revalidation entry point, not raw-to-publication automation. It has been syntax-checked, but not executed end to end in the staging environment.
+To repeat the independently validated statistical comparisons, use the original restricted archives in authorised local storage:
 
-## Raw-data reconstruction and full publication pipeline
+```bash
+bash scripts/revalidate_local.sh /path/to/authorised/archives /path/to/new/private/validation
+```
 
-Historical base source is preserved verbatim, including early paired and Wald calculations that are **not** the final reporting analysis. For authorised local reconstruction, export the unchanged `Source_codes` workbook sheet as CSV and run `python code/historical_base/01_reanalyse.py /private/source.csv /private/new_base`. This creates restricted participant-level derivatives; do not commit them. Run the original base R validation in the new base folder with `Rscript /path/to/repository/code/historical_base/03_validate_in_R.R` (optional raw SAV path as documented in the original archive).
+To regenerate and compare the 22 publication display tables from the frozen analytical inputs:
 
-The independent profile reference script uses `new_base/R_validation`; run `python code/profile_validation/profile_robustness.py /private/new_base /private/stage6/QC`. The addendum Python script expects the original base ZIP, Stage 6 directory and output directory; it can be run with the original local archives. The final profile reference generator takes the base directory and Stage 7 QC output directory. The table generator expects the validated Stage 6 reporting directory, base directory and Stage 7 output directory (containing QC/P1_profile_reference.csv). Preserve source files and work on copies. The consolidation of Stage 6 reporting inputs still requires an explicit reproducible step and comparison to frozen outputs; do not claim a complete raw-to-final rerun until it has been implemented and tested.
+```bash
+bash scripts/rebuild_tables_local.sh /path/to/authorised/archives /path/to/new/private/tables
+```
 
-## Repository contents
+These commands require new output directories outside the Git checkout. See the [execution guide](docs/execution-guide.md) for prerequisites, archive names, the historical reconstruction route and limitations.
 
-- `code/` — original recovered R and Python source, grouped by provenance and analytical status.
-- `code_manifest.csv` — original archive/member and SHA-256 for each recovered source file.
-- `scripts/` — static checks and local numerical validation runner.
-- `docs/` — scientific decisions, data-access restrictions and figure recovery register.
+## Repository navigation
 
-The current repository kit does not contain manuscripts, raw/derived study data, Prism individual-score files, reference result tables or figures. See `docs/figure-register.md` for exact plot source gaps. A public release, data-access process, authorship/citation file, licence and permanent DOI require study-team approval.
+| Path | Purpose |
+| --- | --- |
+| [code/profile_validation/](code/profile_validation/) | Profile-likelihood estimates and independent R comparisons |
+| [code/additional_models/](code/additional_models/) | Mutually adjusted exploratory models and four-domain sensitivity analyses |
+| [code/final_reporting/](code/final_reporting/) | Final profile checks and publication table generation |
+| [code/figures/](code/figures/) | Recovered plotting and figure validation scripts |
+| [code/historical_base/](code/historical_base/) | Original reconstruction and historical analyses, including superseded models |
+| [code_manifest.csv](code_manifest.csv) | Original archive, member path and SHA-256 for every recovered script |
+| [scripts/](scripts/) | Local execution and code-integrity checks |
+| [docs/](docs/) | Scientific decisions, governance, validation, environment and release documentation |
+
+Historical pair-based estimates and Wald-based alternatives are retained for provenance only, not as final or sensitivity analyses of artificial pairs. See [analysis decisions](docs/analysis-decisions.md).
+
+## Data availability and ethics
+
+The code-only repository does not include participant-level clinical information, individual CTQ scores, raw SPSS files, reconstructed datasets or unpublished result tables. Access to data is subject to the study team's ethics and institutional governance. Do not upload restricted data, even to private branches, GitHub Issues or Actions. See [data access](docs/data-access.md) and [security guidance](SECURITY.md).
+
+## Citation and release status
+
+This is a private pre-release repository, not a final archival release. Cite an approved tagged version and persistent identifier when available. The corresponding author and study team must approve the author list, code licence, data-access wording and public release before submission or publication. See [citation guidance](docs/citation.md).
+
+For methodological or software queries, contact the study team through the corresponding author or repository maintainer. Do not submit clinical data in an issue.
