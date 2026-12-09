@@ -1,0 +1,23 @@
+name: Code integrity (no research data)
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  static-checks:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - name: Verify archived code fingerprints and Python syntax
+        run: python3 scripts/check_code.py
+      - name: Verify local shell wrappers
+        run: |
+          bash -n scripts/revalidate_local.sh
+          bash -n scripts/rebuild_tables_local.sh
+      - name: Verify tracked file policy
+        run: python3 scripts/check_tracked_files.py

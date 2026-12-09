@@ -1,0 +1,21 @@
+"""Fail on unapproved tracked file types; not a substitute for disclosure review."""
+from pathlib import PurePosixPath
+import subprocess
+
+files = subprocess.check_output(["git", "ls-files", "-z"]).decode("utf-8").split("\0")
+exact = {".gitignore", ".gitattributes", "README.md", "SECURITY.md",
+         "CONTRIBUTING.md", "CHANGELOG.md", "requirements.txt",
+         "requirements-table-test.txt", "code_manifest.csv"}
+bad = []
+for f in filter(None, files):
+    p = PurePosixPath(f)
+    allowed = (f in exact or
+               (p.parts[0] == "code" and p.suffix in {".R", ".py"}) or
+               (p.parts[0] == "docs" and p.suffix == ".md") or
+               (p.parts[0] == "scripts" and p.suffix in {".sh", ".py"}) or
+               (f == ".github/workflows/code-integrity.yml"))
+    if not allowed:
+        bad.append(f)
+if bad:
+    raise SystemExit("Unexpected tracked paths: " + ", ".join(bad))
+print("Tracked file policy passed. Manual confidentiality review remains required.")

@@ -1,0 +1,5 @@
+* text=auto
+# Preserve byte-identical archived code and source manifest on checkout.
+code/** -text
+code_manifest.csv -text
+*.sh text eol=lf
