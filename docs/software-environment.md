@@ -33,3 +33,5 @@ The reported `pip check` found no broken requirements, and all table checks pass
 Exact R package inventories remain in the archived session records. Original figure dependency versions and full transitive environment locks have not been established. No claim of an identical environment on arbitrary operating systems is made.
 
 Recommended practice: preserve sessionInfo(), pip freeze, platform, and commit hash with each authorised rerun. Do not store private directory names or clinical results in public logs.
+
+On 10 December 2026, the maintainer confirmed creation of local Python package/version, R session/package and Git commit inventories outside the Git checkout before figure dependency installation. The files' existence was reported; their full contents have not yet been audited. No private paths or participant records are included in the repository.

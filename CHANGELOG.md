@@ -2,6 +2,8 @@
 
 ## Unreleased — 10 December 2026
 
+- Recorded local figure-source inventory and environment snapshot creation; original polished P1 Figure 1 source located, with final rendering equivalence still pending. P2 Option E archive contains no listed plotting code.
+
 - Recorded successful macOS GitHub-checkout table reproduction (290 assertions, 22 byte-identical CSVs, four Word table collections) and the reported Python dependency versions.
 - Added a dependency-import preflight to the publication-table runner and documented isolated Python environment setup; clinical input copying succeeded in the initial macOS attempt, and the dependency issue was resolved in the successful subsequent run.
 

@@ -13,6 +13,7 @@
 
 ## Required before claiming complete reproducibility
 
+- [x] Locate the original local polished Figure 1 source and earlier P2 plotting sources; record source inventory and capture local environment inventories.
 - [ ] Recover or reconstruct and verify the exact final plotting sources for psychiatric case Figure 1 and circumstances Figures 1 and 2.
 - [ ] Regenerate all nine selected figures and compare numerical encodings, intervals, labels and colour mappings against approved artwork.
 - [ ] Consolidate the transition from raw reconstruction to validated reporting tables without frozen intermediate results.
