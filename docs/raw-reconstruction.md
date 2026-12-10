@@ -21,3 +21,7 @@ The comparison checks the full reconstructed schema, 168 unique record-linkage k
 Preparation test: the Python reconstruction and comparison were executed using an 86-column projection of the original coded export. All 168 records and 47 columns matched exactly, with identical row order. The actual original SAV and R runtime were unavailable in the setup environment. The original SAV export has not yet been executed; do not claim raw-to-input validation until the local run passes.
 
 A successful gate does not by itself prove raw-to-publication reproducibility. The later workflow must generate all final model, reporting and plotting inputs from the newly reconstructed records, then compare them with frozen outputs; frozen results must never serve as newly generated results.
+
+## Original SAV validation completed — 10 December 2026
+
+The maintainer supplied local terminal evidence that the original SAV was successfully read using foreign 0.8.91. The restricted coded export contained 168 records, 84 per clinical group. All 47 reconstructed columns matched the frozen reference exactly after key alignment, including missingness; original row order was identical. The 26 archived-source integrity checks passed. No regression models were executed and no original files were modified. This is a source-to-input verification, not a new downstream model fit. The local reconstruction report and derived records remain in authorised storage.

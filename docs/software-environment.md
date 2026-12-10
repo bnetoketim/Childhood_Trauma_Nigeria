@@ -41,3 +41,5 @@ The figure candidate environment is separate (requirements-figures.txt). Direct 
 ## Successful macOS figure environment — 10 December 2026
 
 The installation transcript records all seven direct dependencies matching requirements-figures.txt and pip 26.3.1. Additional installed packages reported: contourpy 1.4.0, cycler 0.12.1, fonttools 4.69.1, kiwisolver 1.5.1, packaging 26.4, patsy 1.0.3, pyparsing 3.3.3, python-dateutil 4.0.0, pytz 2026.6 and tzdata 2026.6. The installation reported no broken requirements; all nine figure candidates rendered. This is an installation-transcript inventory rather than a verified full pip freeze. Preserve the actual environment export, Python version and commit locally before any further dependency changes. Final visual/numerical review and a complete R environment specification remain pending.
+
+The original SAV reconstruction passed on macOS using R foreign 0.8.91 (maintainer-supplied terminal evidence). The fresh profile refitting runner requires the already validated table environment and logistf 1.26.1; no additional Python dependencies are needed.

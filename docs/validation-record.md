@@ -53,10 +53,18 @@ The maintainer reported a successful read-only audit of all nine actual local fi
 
 A maintained SAV-to-analytical-input entry point was prepared using the exact archived pre-model Python reconstruction block, without running the superseded regression analyses. In the setup environment, the same reconstruction block was tested on an 86-column projection of the original coded workbook export. All 168 records and 47 reconstructed columns, including missing values and original row order, matched the frozen input exactly. The original SAV and R runtime were not available for this test; actual SAV import and R export on the authorised local machine remain pending. The frozen reference is read for comparison only, not to reconstruct values. This gate does not regenerate all final tables or figures.
 
+### Original SAV reconstruction completed — 10 December 2026
+
+The maintainer reported successful execution of the SAV gate using foreign 0.8.91 on macOS. The coded export passed the 168-record and 84-per-group checks. All 7,896 analytical cells (168 × 47), including missingness, matched the frozen reconstructed input exactly, with identical row order. No original files were changed and no regression models fitted. This closes source-to-input verification, based on maintainer-supplied terminal evidence.
+
+## Fresh profile refitting — preparation
+
+A maintained Python entry point reuses the identical archived profile-likelihood fitting function (verified by AST comparison across three archived sources). It regenerates all seven final contrast families directly from reconstructed records, using explicit coding and contrast definitions rather than frozen model estimates. In the setup environment all 145 fresh Python contrasts passed the comparison to frozen Python profile estimates, including sample sizes, odds ratios, profile limits, p-values and applicable BH q-values. No paired models were fitted. This test used the available reconstructed dataset; the actual SAV-derived local run and the independent logistf comparisons on its fresh outputs remain pending. The new entry point calls the three original R validators on freshly generated contrast inputs and fails if a comparison or warning check fails. Publication table and plotting-input reconstruction are separate outstanding gates.
+
 ## Source integrity
 
 The initial 34-file source import was verified by comparing Git blob hashes with the original local package. All 34 matched. The 25 recovered R/Python scripts were independently checked against the SHA-256 provenance manifest; all Python sources passed syntax parsing. R execution was not repeated in the repository setup environment because R was unavailable.
 
 ## Outstanding
 
-Actual SAV import and source-to-input validation, consolidation of the raw-data-to-validated-reporting and figure-input workflow, full dependency locking, testing the revised dual-input R wrapper (the underlying R scripts and table wrapper passed on macOS), and study-team release approval. No restricted participant data or result tables are included here.
+Local SAV-derived fresh profile refitting and independent R validation, consolidation of the raw-data-to-validated-reporting and figure-input workflow, full dependency locking, testing the revised dual-input R wrapper (the underlying R scripts and table wrapper passed on macOS), and study-team release approval. No restricted participant data or result tables are included here.

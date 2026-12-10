@@ -21,7 +21,9 @@
 - [x] Verify archived plotting aggregates against the frozen reporting tables (24 proportions and Wilson intervals, three ORs and intervals, 18 contrasts and 96 heatmap cells).
 - [x] Run the read-only audit against the exact Mac scratch inputs and recorded figure hashes; nine fingerprint sets and all five numerical audits passed (maintainer-supplied terminal evidence). Full-resolution vector and TIFF equivalence is not claimed.
 - [x] Prepare raw-source reconstruction gate and test its Python reconstruction on the original coded export (168 × 47 exact agreement).
-- [ ] Execute the actual original SAV import and reconstruction gate locally; compare every reconstructed column and missing value.
+- [x] Execute the actual original SAV import and reconstruction gate locally; all 168 × 47 values and missingness agree exactly, original row order retained (maintainer-supplied evidence).
+- [x] Prepare fresh seven-family profile refitting; all 145 Python contrasts passed frozen comparison in the setup environment.
+- [ ] Execute fresh profile refitting using the local SAV-derived reconstruction and independently validate all 145 contrasts with logistf.
 - [ ] Consolidate the transition from raw reconstruction to validated reporting tables without frozen intermediate results.
 - [ ] Lock the full R and Python environments and verify clean-checkout execution on an authorised machine.
 - [x] Confirm that the revised dual-input table wrapper executes successfully with authorised extracted inputs on macOS.

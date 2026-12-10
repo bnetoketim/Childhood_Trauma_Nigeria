@@ -22,7 +22,8 @@ The study comprised 168 adults (84 psychiatric cases and 84 screen-negative gene
 | Independent statistical validation | 145 coefficient checks passed in the original validation and again from a local GitHub checkout on 10 December 2026; zero recorded warnings, including repeat checks |
 | Publication table audit | 290 assertions passed and 22 regenerated display CSVs byte-identical to frozen references, repeated from the local GitHub checkout on 10 December 2026 |
 | Final figure source | All nine candidates rendered from the macOS GitHub checkout on 10 December 2026; four matched decoded RGB pixels exactly; five passed scientific-content visual review with non-identical raster/layout details; frozen aggregate inputs verified against reporting tables |
-| Raw-data reconstruction | Source-to-input gate prepared; 168 records × 47 columns matched in a coded-export test; actual SAV test pending |
+| Raw-data reconstruction | Original SAV reconstructed on macOS on 10 December 2026; all 168 × 47 values and missingness agree exactly, same row order |
+| Fresh profile refitting | Maintained seven-family runner tested in Python against the frozen profiles (145/145); local SAV-derived refit and independent R execution pending |
 | Fully automated raw-to-publication workflow | Not yet verified |
 | Data access, licence and permanent archive | Subject to study-team and institutional approval |
 
@@ -67,7 +68,7 @@ The runner uses authorised extracted or archived figure inputs, saves candidate 
 
 ## Source-to-input reconstruction
 
-The maintained entry point reads an authorised local original SPSS file, reconstructs the analytical input using the archived pre-model logic, and compares all reconstructed values with the frozen reference. See [raw reconstruction gate](docs/raw-reconstruction.md). It does not fit historical paired models or use the frozen reference to construct values. A successful gate is a prerequisite, not an end-to-end pipeline.
+The maintained entry point reads an authorised local original SPSS file, reconstructs the analytical input using the archived pre-model logic, and compares all reconstructed values with the frozen reference. See [raw reconstruction gate](docs/raw-reconstruction.md). It does not fit historical paired models or use the frozen reference to construct values. The actual original SAV gate passed on macOS. See [fresh profile refitting](docs/profile-refitting.md) for the next step; this is not yet an end-to-end pipeline.
 
 ## Repository navigation
 

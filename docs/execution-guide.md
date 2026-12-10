@@ -91,3 +91,5 @@ This validates the reported nine-figure input, candidate/reference PNG and rende
 ## F. Maintained original SAV reconstruction gate
 
 See [raw-reconstruction.md](raw-reconstruction.md). Unlike the historical full analysis, the maintained gate runs only the pre-model reconstruction block. Use the validated table environment and R with foreign installed. The gate requires the original SAV and the frozen reconstructed input (comparison only); it creates a new private workspace. The Python reconstruction has passed a coded-export projection test, but the original SAV export has not yet been executed in the setup environment.
+
+The original SAV gate passed on macOS on 10 December 2026; see raw-reconstruction.md. Continue with [fresh profile refitting](profile-refitting.md) using that verified reconstruction workspace. The maintained refitting runner uses the reconstructed records, not frozen regression outputs, to calculate the profiles and generates its own factor-code dictionary. Frozen estimates are comparison references only. The fresh Python refit test passed against archived reconstructed records; the combined local Python/R run remains pending.
