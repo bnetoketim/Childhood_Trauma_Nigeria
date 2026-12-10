@@ -39,11 +39,20 @@ Required packages or their corresponding extracted directories:
 - Okeke_Stage6_Validated_Reporting.zip
 - Okeke_Stage7_PreFreeze.zip
 
-Create a local virtual environment outside the checkout, install the direct test dependencies and run:
+Create a local virtual environment outside the checkout, activate it, install the direct test dependencies and check the installation. From the repository root, for example:
+
+    python3 -m venv /private/okeke-table-env
+    source /private/okeke-table-env/bin/activate
+    python -m pip install -r requirements-table-test.txt
+    python -m pip check
+
+The reference Python version was 3.13.5. A different 3.13 patch release may be used for the local test; record the actual version and check the resulting tables rather than assume equivalence. The direct requirements do not lock transitive dependencies. The runner checks imports before creating a workspace or copying clinical inputs.
+
+With the virtual environment still active, run:
 
     bash scripts/rebuild_tables_local.sh /private/inputs /private/new-table-run
 
-The wrapper regenerates tables from the frozen validated reporting inputs. It compares every display CSV byte-for-byte to its reference and verifies 290 successful assertions. It does not process original raw data. The extracted-directory wrapper has not yet been tested end-to-end on macOS. Word output is generated but not compared at the binary level.
+The wrapper regenerates tables from the frozen validated reporting inputs. It compares every display CSV byte-for-byte to its reference and verifies 290 successful assertions. It does not process original raw data. The extracted-directory copy step was confirmed on macOS; the first attempt stopped at import because the active interpreter lacked pandas. The end-to-end table comparison on macOS remains pending. Word output is generated but not compared at the binary level.
 
 ## D. Historical raw-data reconstruction
 

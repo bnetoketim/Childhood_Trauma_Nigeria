@@ -7,6 +7,12 @@ if [ "$#" -ne 2 ]; then echo "Usage: $0 INPUT_DIRECTORY NEW_PRIVATE_WORK_DIRECTO
 inputs=$(cd "$1" && pwd -P)
 work=$2
 if [ -e "$work" ]; then echo "Use a new, non-existing private work directory." >&2; exit 2; fi
+# Check the selected interpreter before creating or copying private inputs.
+if ! python3 -c 'import numpy, pandas; from scipy.stats import norm; from statsmodels.stats.multitest import multipletests; from docx import Document' ; then
+  echo "Python dependencies unavailable in the active interpreter." >&2
+  echo "Activate a dedicated virtual environment and install requirements-table-test.txt (see docs/execution-guide.md)." >&2
+  exit 1
+fi
 mkdir -m 700 "$work"
 work=$(cd "$work" && pwd -P)
 case "$work/" in "$repo/"*) echo "Workspace must be outside repository" >&2; exit 2;; esac
