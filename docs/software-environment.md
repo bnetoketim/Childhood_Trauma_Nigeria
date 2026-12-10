@@ -14,6 +14,22 @@
 | Pillow | 12.3.0 | Available in table regeneration environment, not verified as original figure runtime |
 | GraphPad Prism | 11.2.0 (337) | Local graphical exploration |
 
+## Reported macOS table reproduction environment — 10 December 2026
+
+Python 3.13.7 (arm64 macOS); direct dependencies verified against requirements-table-test.txt. The installation transcript additionally records the following package versions (not a complete independently captured `pip freeze` inventory):
+
+| Package | Installed version |
+| --- | --- |
+| lxml | 6.2.1 |
+| packaging | 26.4 |
+| patsy | 1.0.3 |
+| python-dateutil | 4.0.0 |
+| pytz | 2026.6 |
+| typing_extensions | 4.16.0 |
+| tzdata | 2026.6 |
+
+The reported `pip check` found no broken requirements, and all table checks passed. Preserve the actual full environment export before installing additional figure dependencies. These observations do not establish a cross-platform dependency lock.
+
 Exact R package inventories remain in the archived session records. Original figure dependency versions and full transitive environment locks have not been established. No claim of an identical environment on arbitrary operating systems is made.
 
 Recommended practice: preserve sessionInfo(), pip freeze, platform, and commit hash with each authorised rerun. Do not store private directory names or clinical results in public logs.

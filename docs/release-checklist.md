@@ -7,6 +7,7 @@
 - [x] 145 independent coefficient comparisons passed in the original local validation.
 - [x] Repeated all 145 comparisons from a local GitHub checkout on 10 December 2026 using extracted analytical inputs; zero recorded warnings (maintainer-supplied terminal evidence).
 - [x] Table generation retested: 290 assertions and 22 matching display CSVs.
+- [x] Repeated publication-table generation from the local GitHub checkout on 10 December 2026: 290 assertions passed, 22 byte-identical CSVs and four Word table collections regenerated (maintainer-supplied terminal evidence).
 - [x] Group-matched design and final statistical decisions documented.
 - [x] No participant-level datasets, result tables or figures included in the source import.
 
@@ -16,7 +17,8 @@
 - [ ] Regenerate all nine selected figures and compare numerical encodings, intervals, labels and colour mappings against approved artwork.
 - [ ] Consolidate the transition from raw reconstruction to validated reporting tables without frozen intermediate results.
 - [ ] Lock the full R and Python environments and verify clean-checkout execution on an authorised machine.
-- [ ] Confirm that the revised dual-input local validation and table wrappers execute successfully with the authorised inputs. The three underlying R scripts have already passed from the checkout.
+- [x] Confirm that the revised dual-input table wrapper executes successfully with authorised extracted inputs on macOS.
+- [ ] Test the revised dual-input R wrapper itself; the three underlying R scripts have already passed from the checkout.
 - [ ] Resolve outstanding author queries and verify final manuscript/table/figure consistency.
 
 ## Required before public archival release

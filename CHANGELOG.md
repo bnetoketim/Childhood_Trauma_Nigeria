@@ -2,10 +2,11 @@
 
 ## Unreleased — 10 December 2026
 
-- Added a dependency-import preflight to the publication-table runner and documented isolated Python environment setup; clinical input copying succeeded in the initial macOS attempt, but table generation remains pending installation of dependencies.
+- Recorded successful macOS GitHub-checkout table reproduction (290 assertions, 22 byte-identical CSVs, four Word table collections) and the reported Python dependency versions.
+- Added a dependency-import preflight to the publication-table runner and documented isolated Python environment setup; clinical input copying succeeded in the initial macOS attempt, and the dependency issue was resolved in the successful subsequent run.
 
 - Recorded successful local GitHub-checkout reproduction of all 145 coefficient comparisons with zero warnings (10 December 2026).
-- Updated local wrappers and runbook to accept extracted directories as well as original ZIP archives. Revised wrappers await local end-to-end testing.
+- Updated local wrappers and runbook to accept extracted directories as well as original ZIP archives. The extracted-input table wrapper passed on macOS; the revised R wrapper itself awaits end-to-end testing.
 - Initial private code-only repository established (9 December 2026).
 - Imported 25 provenance-preserved R and Python scripts and supporting documentation.
 - Recorded previous independent statistical validation (145 passing coefficient checks).

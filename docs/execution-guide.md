@@ -52,7 +52,7 @@ With the virtual environment still active, run:
 
     bash scripts/rebuild_tables_local.sh /private/inputs /private/new-table-run
 
-The wrapper regenerates tables from the frozen validated reporting inputs. It compares every display CSV byte-for-byte to its reference and verifies 290 successful assertions. It does not process original raw data. The extracted-directory copy step was confirmed on macOS; the first attempt stopped at import because the active interpreter lacked pandas. The end-to-end table comparison on macOS remains pending. Word output is generated but not compared at the binary level.
+The wrapper regenerates tables from the frozen validated reporting inputs. It compares every display CSV byte-for-byte to its reference and verifies 290 successful assertions. It does not process original raw data. The extracted-directory route was successfully executed on macOS on 10 December 2026 in a Python 3.13.7 virtual environment with the five pinned direct dependencies. All 290 assertions and 22 byte comparisons passed. The first attempt without pandas was resolved by creating the isolated environment. Word output is generated but not compared at the binary level.
 
 ## D. Historical raw-data reconstruction
 
