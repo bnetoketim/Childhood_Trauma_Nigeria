@@ -14,6 +14,7 @@ for f in filter(None, files):
                (p.parts[0] == "code" and p.suffix in {".R", ".py"}) or
                (p.parts[0] == "docs" and p.suffix == ".md") or
                (p.parts[0] == "scripts" and p.suffix in {".sh", ".py"}) or
+               (f == "scripts/export_sav_codes.R") or
                (f == ".github/workflows/code-integrity.yml"))
     if not allowed:
         bad.append(f)

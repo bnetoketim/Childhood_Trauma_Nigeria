@@ -45,10 +45,18 @@ The maintainer supplied terminal evidence of successful dependency installation 
 
 The five non-identical paired PNGs from the maintainer's macOS run were inspected. All five left panels exactly matched the approved archived references after the same thumbnail resizing. All five right panels passed visual review for scientific content, with minor raster/layout/annotation-colour differences. Separately, the available archived numerical inputs were tested against validated reporting tables: 24 proportions and Wilson intervals (P1 Figures 1 and 3), three non-reference adjusted odds ratios and profile intervals (P1 Figure 4), 18 pooled contrasts (P2 Figure 1) and 96 clinic-stratified cells (P2 Figure 2). All checks passed. For P1 Figure 4, the final profile reference was also checked within numerical tolerance. This does not establish identity of the full-resolution PNG, PDF or TIFF files. The actual scratch input and render-script hashes from the Mac run remain to be checked using the new read-only local input audit. No original manuscript artwork or study estimates were changed.
 
+### Local figure input audit completed — 10 December 2026
+
+The maintainer reported a successful read-only audit of all nine actual local figure input, PNG and render-script fingerprint sets, and of the five numerical comparisons against frozen reporting tables. No files changed. This completes the frozen-input PNG scientific-content review and local provenance checks. Vector and TIFF equivalence was not independently established.
+
+## Raw reconstruction gate — preparation
+
+A maintained SAV-to-analytical-input entry point was prepared using the exact archived pre-model Python reconstruction block, without running the superseded regression analyses. In the setup environment, the same reconstruction block was tested on an 86-column projection of the original coded workbook export. All 168 records and 47 reconstructed columns, including missing values and original row order, matched the frozen input exactly. The original SAV and R runtime were not available for this test; actual SAV import and R export on the authorised local machine remain pending. The frozen reference is read for comparison only, not to reconstruct values. This gate does not regenerate all final tables or figures.
+
 ## Source integrity
 
 The initial 34-file source import was verified by comparing Git blob hashes with the original local package. All 34 matched. The 25 recovered R/Python scripts were independently checked against the SHA-256 provenance manifest; all Python sources passed syntax parsing. R execution was not repeated in the repository setup environment because R was unavailable.
 
 ## Outstanding
 
-Local run fingerprint and frozen-input audit, consolidation of the raw-data-to-validated-reporting and figure-input workflow, full dependency locking, testing the revised dual-input R wrapper (the underlying R scripts and table wrapper passed on macOS), and study-team release approval. No restricted participant data or result tables are included here.
+Actual SAV import and source-to-input validation, consolidation of the raw-data-to-validated-reporting and figure-input workflow, full dependency locking, testing the revised dual-input R wrapper (the underlying R scripts and table wrapper passed on macOS), and study-team release approval. No restricted participant data or result tables are included here.

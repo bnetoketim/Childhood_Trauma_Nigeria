@@ -87,3 +87,7 @@ After a successful nine-figure run, keep the figure environment active and run:
     python scripts/verify_figure_inputs_local.py --project-root /private/study --run /private/completed-figure-run
 
 This validates the reported nine-figure input, candidate/reference PNG and render-script fingerprints, then checks the five non-identical figure inputs against the frozen validated reporting tables (and final profile reference). It reads the existing workspace without regenerating or changing files. The numerical audit function has passed using the archived inputs. The complete local run audit awaits maintainer execution. No raw-data-to-figure analysis or vector/TIFF identity is implied.
+
+## F. Maintained original SAV reconstruction gate
+
+See [raw-reconstruction.md](raw-reconstruction.md). Unlike the historical full analysis, the maintained gate runs only the pre-model reconstruction block. Use the validated table environment and R with foreign installed. The gate requires the original SAV and the frozen reconstructed input (comparison only); it creates a new private workspace. The Python reconstruction has passed a coded-export projection test, but the original SAV export has not yet been executed in the setup environment.

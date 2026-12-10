@@ -19,7 +19,9 @@
 - [x] Complete macOS rendering for all nine candidates, including P2 Figure 2 with cmcrameri 1.9; four exact decoded RGB matches (maintainer-supplied terminal evidence).
 - [x] Inspect five non-identical local comparison PNGs; confirm all reference panels and accept scientific-content visual equivalence. Retain approved artwork.
 - [x] Verify archived plotting aggregates against the frozen reporting tables (24 proportions and Wilson intervals, three ORs and intervals, 18 contrasts and 96 heatmap cells).
-- [ ] Run the read-only audit against the exact Mac scratch inputs and recorded figure hashes; full-resolution vector and TIFF equivalence is not claimed.
+- [x] Run the read-only audit against the exact Mac scratch inputs and recorded figure hashes; nine fingerprint sets and all five numerical audits passed (maintainer-supplied terminal evidence). Full-resolution vector and TIFF equivalence is not claimed.
+- [x] Prepare raw-source reconstruction gate and test its Python reconstruction on the original coded export (168 × 47 exact agreement).
+- [ ] Execute the actual original SAV import and reconstruction gate locally; compare every reconstructed column and missing value.
 - [ ] Consolidate the transition from raw reconstruction to validated reporting tables without frozen intermediate results.
 - [ ] Lock the full R and Python environments and verify clean-checkout execution on an authorised machine.
 - [x] Confirm that the revised dual-input table wrapper executes successfully with authorised extracted inputs on macOS.
