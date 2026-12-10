@@ -2,6 +2,8 @@
 
 ## Unreleased — 10 December 2026
 
+- Recorded successful macOS GitHub-checkout generation of all nine selected figure candidates with the dedicated figure environment; four exact decoded RGB matches, five pending review. All required output formats were generated. No figures or participant data were committed.
+
 - Imported the checksum-verified original P1 Figure 1 source (26 archived sources total), added explicit figure layout adaptations and a private-workspace figure runner with reference comparison. Eight candidates rendered in the setup environment; four matched approved PNGs exactly. Heatmap execution and final macOS review remain pending.
 - Preserved the maintainer's complete reported macOS table package inventory and added separate figure test requirements.
 

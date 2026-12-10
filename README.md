@@ -21,7 +21,7 @@ The study comprised 168 adults (84 psychiatric cases and 84 screen-negative gene
 | Original analytical sources | 26 scripts preserved with archive-level provenance and SHA-256 fingerprints |
 | Independent statistical validation | 145 coefficient checks passed in the original validation and again from a local GitHub checkout on 10 December 2026; zero recorded warnings, including repeat checks |
 | Publication table audit | 290 assertions passed and 22 regenerated display CSVs byte-identical to frozen references, repeated from the local GitHub checkout on 10 December 2026 |
-| Final figure source | Candidate generation for all nine figures; eight rendered in the setup environment, four pixel-identical to approved PNGs; final heatmap and macOS review pending |
+| Final figure source | All nine candidates rendered from the macOS GitHub checkout on 10 December 2026; four matched decoded RGB pixels exactly; five require visual and numerical review |
 | Fully automated raw-to-publication workflow | Not yet verified |
 | Data access, licence and permanent archive | Subject to study-team and institutional approval |
 

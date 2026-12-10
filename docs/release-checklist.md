@@ -3,7 +3,7 @@
 ## Verified
 
 - [x] Private repository created and source imported.
-- [x] 25 original R/Python sources verified against archive provenance manifest.
+- [x] 26 original R/Python sources verified against archive provenance manifest.
 - [x] 145 independent coefficient comparisons passed in the original local validation.
 - [x] Repeated all 145 comparisons from a local GitHub checkout on 10 December 2026 using extracted analytical inputs; zero recorded warnings (maintainer-supplied terminal evidence).
 - [x] Table generation retested: 290 assertions and 22 matching display CSVs.
@@ -16,8 +16,9 @@
 - [x] Locate the original local polished Figure 1 source and earlier P2 plotting sources; record source inventory and capture local environment inventories.
 - [x] Recover and checksum-verify the original P1 Figure 1 source; preserve both original earlier P2 sources and construct candidate final-layout adaptations.
 - [x] Render eight selected figure candidates in the setup environment; four PNGs match exactly.
-- [ ] Complete P2 Figure 2 rendering and verify all selected layouts on macOS, including reconstructed figures.
-- [ ] Regenerate all nine selected figures and compare numerical encodings, intervals, labels and colour mappings against approved artwork.
+- [x] Complete macOS rendering for all nine candidates, including P2 Figure 2 with cmcrameri 1.9; four exact decoded RGB matches (maintainer-supplied terminal evidence).
+- [ ] Review five non-identical candidates against approved artwork and frozen numerical encodings.
+- [ ] Complete comparison of numerical encodings, intervals, labels and colour mappings against approved artwork; rendering alone is not acceptance.
 - [ ] Consolidate the transition from raw reconstruction to validated reporting tables without frozen intermediate results.
 - [ ] Lock the full R and Python environments and verify clean-checkout execution on an authorised machine.
 - [x] Confirm that the revised dual-input table wrapper executes successfully with authorised extracted inputs on macOS.
