@@ -13,3 +13,7 @@ The output must be new and outside the checkout. The references directory must c
 ## Acceptance and limitations
 
 Require 290 passing assertions, 22/22 byte-identical display CSVs and four regenerated Word collections. In the setup environment the assembly and formatter passed using archived R diagnostic/profile results as test stand-ins. An initial closed-form crude CI produced a single rounded endpoint discrepancy; the maintained runner instead reuses the archived R GLM procedure. All 22 tables matched in the proxy test with the archived crude outputs. R was unavailable in that environment; the fresh local R diagnostics and combined fresh-output run remain untested. Word collections are historical-format reproducibility outputs, not replacement submission manuscripts; their archival headers/notes may predate later validation. Binary Word equivalence is not claimed. Fresh figure-input construction and one-command integration remain separate tasks. Never commit clinical data or generated reporting outputs.
+
+## Local SAV-derived reporting completed — 10 December 2026
+
+The maintainer supplied terminal evidence of a successful run against the verified SAV reconstruction and fresh validated profiles. The original source CTQ and 14 factor codes agreed, all 290 assertions passed, all 22 display CSVs were byte-identical, and all four Word collections regenerated. Frozen results were not used to assemble the tables. No original files changed. The generated Word collections remain reproducibility outputs, not replacement manuscripts.

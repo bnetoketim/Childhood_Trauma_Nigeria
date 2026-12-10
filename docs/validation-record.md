@@ -69,10 +69,18 @@ The maintainer reported that all seven freshly refitted Python contrast families
 
 A maintained reporting-table runner generates descriptive summaries from reconstructed records, assembles reporting estimates from the freshly validated R/Python profiles, and reuses the original R source audit/bootstrap and crude GLM procedures. The archived table formatter then calculates its 290 checks and creates the 22 display CSVs and four Word collections. The integration test in the setup environment used archived reconstructed records and archived R diagnostic/model results as stand-ins because R was unavailable. With a closed-form crude log-Wald calculation, 21/22 tables matched; the remaining difference was a crude interval endpoint attributable to the original R GLM fitting convention. The maintained runner uses the original GLM function instead. With archived R crude outputs as proxies, all 290 assertions passed and all 22 display CSVs were byte-identical. This is an assembly/formatter test, not fresh R execution. The actual local bootstrap, crude GLM and fresh-profile-to-table integration remain pending. Frozen display tables are used only for comparison in the maintained runner. Figure-input generation remains a separate gate.
 
+### Local SAV-derived reporting completed — 10 December 2026
+
+The maintainer reported successful execution of the fresh reporting runner, including original R source audit and reliability/crude diagnostics. All 290 assertions passed, all 22 display CSVs were byte-identical and four Word collections regenerated. This establishes the SAV-to-publication-table chain through successive local gates, not yet a single-command execution.
+
+## Fresh plotting input construction — preparation
+
+The maintained figure-input builder derives the 13 required CSVs for nine figures from reconstructed records and reporting inputs. It compares schemas, ordered labels, flags, and numerical values against archived plotting inputs only after construction. In a preparation test using the archived reconstructed records and archived validated reporting tables as stand-ins, all 13 comparisons passed (numerical relative tolerance 1e-6, absolute tolerance 1e-12). No fresh local report workspace or fresh rendering was available in that test. The renderer now accepts an explicit fresh-input directory with no fallback to archived plotting inputs. The combined fresh local figure run remains pending.
+
 ## Source integrity
 
 The initial 34-file source import was verified by comparing Git blob hashes with the original local package. All 34 matched. The 25 recovered R/Python scripts were independently checked against the SHA-256 provenance manifest; all Python sources passed syntax parsing. R execution was not repeated in the repository setup environment because R was unavailable.
 
 ## Outstanding
 
-Local fresh reporting-table execution and fresh figure-input regeneration, consolidation of the raw-data-to-validated-reporting and figure-input workflow, full dependency locking, testing the revised dual-input R wrapper (the underlying R scripts and table wrapper passed on macOS), and study-team release approval. No restricted participant data or result tables are included here.
+Local fresh figure-input generation and rendering, single-command integration, full dependency locking, testing the revised dual-input R wrapper (the underlying R scripts and table wrapper passed on macOS), and study-team release approval. No restricted participant data or result tables are included here.

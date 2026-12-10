@@ -3,7 +3,7 @@
 
 Archived source scripts are copied to a new private workspace, and documented
 layout adaptations are applied only to scratch copies. This is a rendering
-workflow using frozen figure inputs, not a raw-data-to-figure analysis.
+workflow using frozen figure inputs by default, or explicitly supplied fresh inputs.
 """
 import argparse
 import hashlib
@@ -88,12 +88,18 @@ def main():
     parser.add_argument('--project-root', required=True, type=Path)
     parser.add_argument('--output', required=True, type=Path)
     parser.add_argument('--figure', action='append', choices=list(SPECS), help='Select one or more figures; default all nine')
+    parser.add_argument('--fresh-inputs', type=Path, help='Directory of newly constructed inputs, organised by figure key; no frozen input fallback')
     args = parser.parse_args()
     project, output = args.project_root.resolve(), args.output.resolve()
     if output == REPO or REPO in output.parents:
         parser.error('Output must be outside the Git checkout')
     if not project.is_dir(): parser.error('Project root not found')
     keys = args.figure or list(SPECS)
+    fresh = args.fresh_inputs.resolve() if args.fresh_inputs else None
+    if fresh is not None:
+        for key in keys:
+            for name in SPECS[key][4].values():
+                if not (fresh/key/name).is_file(): parser.error('Missing fresh input: '+key+'/'+name)
     if len(set(keys)) != len(keys): parser.error('Duplicate figure selection')
     # Fail before copying any private inputs if runtime imports are unavailable.
     import numpy, pandas, scipy, statsmodels, matplotlib, PIL
@@ -105,12 +111,13 @@ def main():
     output.mkdir(mode=0o700, parents=False, exist_ok=False)
     report = {'python':sys.version.split()[0], 'packages':{p:metadata.version(p) for p in ['numpy','pandas','scipy','statsmodels','matplotlib','Pillow']}, 'figures':{}}
     if 'P2_Fig2' in keys: report['packages']['cmcrameri']=metadata.version('cmcrameri')
+    report['input_mode'] = 'fresh' if fresh is not None else 'frozen'
     for key in keys:
         src,folder,archive,member,inputs,adapt,stem,ref=SPECS[key]
         scratch=output/key; scratch.mkdir()
         for name,destination in inputs.items():
             target=scratch/destination; target.parent.mkdir(parents=True,exist_ok=True)
-            target.write_bytes(input_bytes(project,folder,archive,member,name))
+            target.write_bytes((fresh/key/destination).read_bytes() if fresh is not None else input_bytes(project,folder,archive,member,name))
         if key == 'P1_Fig1':
             import pandas as pd
             import numpy as np
@@ -136,7 +143,7 @@ def main():
         (output/'figure_render_report.json').write_text(json.dumps(report,indent=2)+'\n')
         print(key+': rendered; '+result['review'],flush=True)
     print(f'{len(keys)} of {len(keys)} selected figure candidates rendered. Review paired PNGs locally.')
-    print('This is not a full visual or numerical validation, and uses frozen figure inputs.')
+    print('Rendering is not a full visual or numerical validation; input mode: '+report['input_mode']+'.')
 
 
 if __name__=='__main__': main()

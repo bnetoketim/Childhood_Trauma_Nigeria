@@ -25,8 +25,11 @@
 - [x] Prepare fresh seven-family profile refitting; all 145 Python contrasts passed frozen comparison in the setup environment.
 - [x] Execute fresh profile refitting using the local SAV-derived reconstruction and independently validate all 145 contrasts with logistf; 145/145 Python and 145/145 R comparisons passed, zero recorded warnings.
 - [x] Prepare reporting-table assembly; proxy integration test using archived R outputs passed 290 assertions and 22 byte comparisons.
-- [ ] Execute fresh SAV-derived reporting-table assembly including original R bootstrap and crude GLM; confirm all display tables.
-- [ ] Consolidate the transition from raw reconstruction to validated reporting tables without frozen intermediate results.
+- [x] Execute fresh SAV-derived reporting-table assembly including original R bootstrap and crude GLM; 290 assertions and 22 byte comparisons passed, four Word collections regenerated.
+- [x] Consolidate the successive gates from raw reconstruction to validated reporting tables without frozen results used for calculation.
+- [x] Prepare fresh plotting-input construction; 13/13 archived-input comparisons passed in a preparation test.
+- [ ] Execute fresh plotting-input construction and all nine renderings locally.
+- [ ] Consolidate and verify a single-command end-to-end run.
 - [ ] Lock the full R and Python environments and verify clean-checkout execution on an authorised machine.
 - [x] Confirm that the revised dual-input table wrapper executes successfully with authorised extracted inputs on macOS.
 - [ ] Test the revised dual-input R wrapper itself; the three underlying R scripts have already passed from the checkout.

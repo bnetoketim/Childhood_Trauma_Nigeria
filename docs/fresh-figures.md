@@ -1,0 +1,11 @@
+# Fresh figure inputs and rendering
+
+The maintained builder uses the successful SAV reconstruction and fresh reporting workspaces. It calculates the five sorted individual CTQ domain score inputs from the reconstructed records, exact combinations from the domain flags, descriptive plotting inputs from fresh reporting tables and adjusted profile plotting inputs from freshly validated model reporting. It checks the reconstructed dataset fingerprint and the successful reporting summary before constructing inputs. It then compares all 13 generated CSVs against the archived plotting inputs, checking ordered rows, schema, labels, flags and numerical agreement (relative tolerance 1e-6, absolute tolerance 1e-12; BH classifications must agree). No archived plotting values are used in construction.
+
+Activate the separate validated figure environment and run:
+
+    python scripts/build_figures_local.py --project-root /private/study --reconstruction /private/completed-reconstruction --reporting /private/completed-fresh-reporting --output /private/new-fresh-figure-run
+
+The output directory must be new and outside the checkout. The builder writes the inputs under fresh_inputs and calls the existing figure renderer with --fresh-inputs. In that mode, missing fresh inputs stop execution; the renderer never falls back to frozen plotting inputs. Reference artwork is still used for image comparison. All nine figures must render in PNG, PDF and TIFF and the input fingerprints must agree with the new inputs. A fresh_figure_report.json records the input comparison results and render count. Pixel identity is diagnostic, not required for equivalent numerical content. Keep approved manuscript artwork unchanged; review any new visual differences. The output includes restricted individual-score inputs and must not be committed or shared wholesale.
+
+Preparation test: all 13 input comparisons passed using archived reconstructed records and archived validated reporting tables as stand-ins. The modified render mode and actual fresh local run have not yet been executed. The earlier nine-figure macOS rendering and visual review used frozen inputs. Single-command consolidation and complete environment specification remain outstanding.

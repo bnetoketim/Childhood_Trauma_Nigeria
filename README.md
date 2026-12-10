@@ -24,7 +24,8 @@ The study comprised 168 adults (84 psychiatric cases and 84 screen-negative gene
 | Final figure source | All nine candidates rendered from the macOS GitHub checkout on 10 December 2026; four matched decoded RGB pixels exactly; five passed scientific-content visual review with non-identical raster/layout details; frozen aggregate inputs verified against reporting tables |
 | Raw-data reconstruction | Original SAV reconstructed on macOS on 10 December 2026; all 168 × 47 values and missingness agree exactly, same row order |
 | Fresh profile refitting | Local SAV-derived model refitting passed on 10 December 2026: 145/145 Python frozen comparisons and 145/145 independent R comparisons; zero warnings |
-| Fresh reporting tables | Maintained assembly runner prepared; proxy integration test with archived R diagnostics/model outputs passed 290 assertions and 22 byte comparisons; local fresh R-to-table execution pending |
+| Fresh reporting tables | Local SAV-derived reporting passed: 290/290 assertions, 22/22 byte-identical display CSVs, four Word collections |
+| Fresh figure inputs | Construction test passed all 13 required CSV comparisons using archived records/reporting as test inputs; local fresh rendering pending |
 | Fully automated raw-to-publication workflow | Not yet verified |
 | Data access, licence and permanent archive | Subject to study-team and institutional approval |
 
