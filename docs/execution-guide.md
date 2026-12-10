@@ -79,3 +79,11 @@ Use a separate Python environment to preserve the successful table environment. 
 The project root is the local study directory containing R_analysis, Prism_analysis, Archive/Archive and Manuscript_1. The runner expects the original named input files in those directories, or the corresponding ZIP archives (see SPECS in the runner). P1 reference artwork is the V2 manuscript package; P2 reference artwork is from the validated reporting package. The profile-likelihood P2 S1 reference/input is not the earlier Wald-based Option E archive. Use --figure P1_Fig1 (repeat for several figures) for a targeted run.
 
 Only the named required input members are copied into the new private output directory; all source archives and original results remain unchanged. The runner uses the archived source and documented scratch-only adaptations, and saves PNG, PDF and TIFF candidates, paired reference/candidate PNGs and figure_render_report.json. Four selected PNGs matched exactly in the setup environment; four others rendered with differences requiring review. The complete macOS run with cmcrameri 1.9 succeeded on 10 December 2026: all nine candidates rendered and four matched decoded RGB pixels. Five require visual and numerical review. Retain the approved artwork pending review. The figure inputs are frozen intermediate data, not independently recomputed from raw SPSS data by this runner. See figure-register.md for source and adaptation provenance. Do not upload the output directory, individual-score inputs, images or unreviewed reports to GitHub.
+
+### Read-only post-render input audit
+
+After a successful nine-figure run, keep the figure environment active and run:
+
+    python scripts/verify_figure_inputs_local.py --project-root /private/study --run /private/completed-figure-run
+
+This validates the reported nine-figure input, candidate/reference PNG and render-script fingerprints, then checks the five non-identical figure inputs against the frozen validated reporting tables (and final profile reference). It reads the existing workspace without regenerating or changing files. The numerical audit function has passed using the archived inputs. The complete local run audit awaits maintainer execution. No raw-data-to-figure analysis or vector/TIFF identity is implied.

@@ -17,8 +17,9 @@
 - [x] Recover and checksum-verify the original P1 Figure 1 source; preserve both original earlier P2 sources and construct candidate final-layout adaptations.
 - [x] Render eight selected figure candidates in the setup environment; four PNGs match exactly.
 - [x] Complete macOS rendering for all nine candidates, including P2 Figure 2 with cmcrameri 1.9; four exact decoded RGB matches (maintainer-supplied terminal evidence).
-- [ ] Review five non-identical candidates against approved artwork and frozen numerical encodings.
-- [ ] Complete comparison of numerical encodings, intervals, labels and colour mappings against approved artwork; rendering alone is not acceptance.
+- [x] Inspect five non-identical local comparison PNGs; confirm all reference panels and accept scientific-content visual equivalence. Retain approved artwork.
+- [x] Verify archived plotting aggregates against the frozen reporting tables (24 proportions and Wilson intervals, three ORs and intervals, 18 contrasts and 96 heatmap cells).
+- [ ] Run the read-only audit against the exact Mac scratch inputs and recorded figure hashes; full-resolution vector and TIFF equivalence is not claimed.
 - [ ] Consolidate the transition from raw reconstruction to validated reporting tables without frozen intermediate results.
 - [ ] Lock the full R and Python environments and verify clean-checkout execution on an authorised machine.
 - [x] Confirm that the revised dual-input table wrapper executes successfully with authorised extracted inputs on macOS.

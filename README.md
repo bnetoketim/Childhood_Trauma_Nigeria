@@ -21,7 +21,7 @@ The study comprised 168 adults (84 psychiatric cases and 84 screen-negative gene
 | Original analytical sources | 26 scripts preserved with archive-level provenance and SHA-256 fingerprints |
 | Independent statistical validation | 145 coefficient checks passed in the original validation and again from a local GitHub checkout on 10 December 2026; zero recorded warnings, including repeat checks |
 | Publication table audit | 290 assertions passed and 22 regenerated display CSVs byte-identical to frozen references, repeated from the local GitHub checkout on 10 December 2026 |
-| Final figure source | All nine candidates rendered from the macOS GitHub checkout on 10 December 2026; four matched decoded RGB pixels exactly; five require visual and numerical review |
+| Final figure source | All nine candidates rendered from the macOS GitHub checkout on 10 December 2026; four matched decoded RGB pixels exactly; five passed scientific-content visual review with non-identical raster/layout details; frozen aggregate inputs verified against reporting tables |
 | Fully automated raw-to-publication workflow | Not yet verified |
 | Data access, licence and permanent archive | Subject to study-team and institutional approval |
 
@@ -62,7 +62,7 @@ python -m pip install -r requirements-figures.txt
 python scripts/reproduce_figures_local.py --project-root /private/study --output /private/new-figure-run
 ```
 
-The runner uses authorised extracted or archived figure inputs, saves candidate figures and side-by-side comparisons outside Git, and records source/input/output fingerprints. Consult [figure provenance](docs/figure-register.md) and the execution guide for required directory layout and limitations. The three reconstructed final layouts are explicitly distinguished from recovered archived sources; their final equivalence is not yet established.
+The runner uses authorised extracted or archived figure inputs, saves candidate figures and side-by-side comparisons outside Git, and records source/input/output fingerprints. Consult [figure provenance](docs/figure-register.md) and the execution guide for required directory layout and limitations. The three reconstructed final layouts are explicitly distinguished from recovered archived sources. The five non-identical candidates passed scientific-content visual review; retain the approved manuscript artwork. Run the read-only local input audit described in the execution guide to bind the exact local inputs to the validated reporting tables.
 
 ## Repository navigation
 
