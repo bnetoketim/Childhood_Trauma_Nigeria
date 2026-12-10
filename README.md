@@ -19,7 +19,7 @@ The study comprised 168 adults (84 psychiatric cases and 84 screen-negative gene
 | Component | Status |
 | --- | --- |
 | Original analytical sources | 25 scripts preserved with archive-level provenance and SHA-256 fingerprints |
-| Independent statistical validation | 145 coefficient checks passed; zero recorded warnings, including repeat checks |
+| Independent statistical validation | 145 coefficient checks passed in the original validation and again from a local GitHub checkout on 10 December 2026; zero recorded warnings, including repeat checks |
 | Publication table audit | 290 assertions passed; 22 regenerated display CSVs byte-identical to frozen references |
 | Final figure source | Six of nine selected figure scripts recovered; three exact final plotting sources outstanding |
 | Fully automated raw-to-publication workflow | Not yet verified |
@@ -37,19 +37,19 @@ cd Childhood_Trauma_Nigeria
 python3 scripts/check_code.py
 ```
 
-To repeat the independently validated statistical comparisons, use the original restricted archives in authorised local storage:
+To repeat the independently validated statistical comparisons, use the original restricted archives or their extracted directories in authorised local storage:
 
 ```bash
-bash scripts/revalidate_local.sh /path/to/authorised/archives /path/to/new/private/validation
+bash scripts/revalidate_local.sh /path/to/authorised/inputs /path/to/new/private/validation
 ```
 
 To regenerate and compare the 22 publication display tables from the frozen analytical inputs:
 
 ```bash
-bash scripts/rebuild_tables_local.sh /path/to/authorised/archives /path/to/new/private/tables
+bash scripts/rebuild_tables_local.sh /path/to/authorised/inputs /path/to/new/private/tables
 ```
 
-These commands require new output directories outside the Git checkout. See the [execution guide](docs/execution-guide.md) for prerequisites, archive names, the historical reconstruction route and limitations.
+These commands require new output directories outside the Git checkout. See the [execution guide](docs/execution-guide.md) for prerequisites, input names, the historical reconstruction route and limitations. The wrappers prefer existing extracted directories to ZIP files.
 
 ## Repository navigation
 

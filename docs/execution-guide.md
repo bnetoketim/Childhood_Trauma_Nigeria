@@ -18,7 +18,7 @@ From the repository root:
 
 ## B. Repeat the 145 numerical comparisons
 
-Place the following original packages in a private archive directory:
+Place the following original packages or their extracted directories in a private input directory. The extracted directory names are the archive names without `.zip`, except `Okeke_Stage6_Consistency_Audit.zip`, which extracts to `Okeke_Stage6_Consistency`.
 
 - Okeke_Complete_Reanalysis.zip
 - Okeke_Stage6_Consistency_Audit.zip
@@ -27,13 +27,13 @@ Place the following original packages in a private archive directory:
 
 Run:
 
-    bash scripts/revalidate_local.sh /private/archives /private/new-validation-run
+    bash scripts/revalidate_local.sh /private/inputs /private/new-validation-run
 
-The script verifies logistf version, extracts inputs into a new directory, executes three R scripts and asserts all 145 comparisons pass with zero warnings. Review the CSV summaries and session records generated in the local output directories. The source calculations and prior R validations are established; the new wrapper itself has not been end-to-end tested with R in the repository setup environment.
+The script verifies logistf version, copies extracted inputs or unpacks archives into a new directory, executes three R scripts and asserts all 145 comparisons pass with zero warnings. Review the CSV summaries and session records generated in the local output directories. On 10 December 2026 the three R scripts were successfully executed from a clean GitHub checkout using private copies of the extracted inputs, with all 145 checks passing and zero recorded warnings. The revised dual-input wrapper has not yet been run end-to-end on that machine.
 
 ## C. Regenerate the publication display tables
 
-Required packages:
+Required packages or their corresponding extracted directories:
 
 - Okeke_Complete_Reanalysis.zip
 - Okeke_Stage6_Validated_Reporting.zip
@@ -41,9 +41,9 @@ Required packages:
 
 Create a local virtual environment outside the checkout, install the direct test dependencies and run:
 
-    bash scripts/rebuild_tables_local.sh /private/archives /private/new-table-run
+    bash scripts/rebuild_tables_local.sh /private/inputs /private/new-table-run
 
-The wrapper regenerates tables from the frozen validated reporting inputs. It compares every display CSV byte-for-byte to its reference and verifies 290 successful assertions. It does not process original raw data. Word output is generated but not compared at the binary level.
+The wrapper regenerates tables from the frozen validated reporting inputs. It compares every display CSV byte-for-byte to its reference and verifies 290 successful assertions. It does not process original raw data. The extracted-directory wrapper has not yet been tested end-to-end on macOS. Word output is generated but not compared at the binary level.
 
 ## D. Historical raw-data reconstruction
 

@@ -1,20 +1,32 @@
 #!/usr/bin/env bash
 # Re-run the frozen numerical comparisons in a fresh private workspace.
-# Usage: bash scripts/revalidate_local.sh ARCHIVE_DIRECTORY NEW_PRIVATE_WORK_DIRECTORY
+# Usage: bash scripts/revalidate_local.sh INPUT_DIRECTORY NEW_PRIVATE_WORK_DIRECTORY
 set -euo pipefail
 umask 077
 repo=$(cd "$(dirname "$0")/.." && pwd -P)
 if [ "$#" -ne 2 ]; then echo "Usage: $0 ARCHIVE_DIRECTORY NEW_PRIVATE_WORK_DIRECTORY" >&2; exit 2; fi
-archives=$(cd "$1" && pwd -P)
+inputs=$(cd "$1" && pwd -P)
 work=$2
 if [ -e "$work" ]; then echo 'Use a new, non-existing private work directory.' >&2; exit 2; fi
-mkdir -p "$work"; work=$(cd "$work" && pwd -P)
+mkdir -m 700 "$work"; work=$(cd "$work" && pwd -P)
 case "$work/" in "$repo/"*) echo 'Workspace must be outside repository' >&2; exit 2;; esac
 command -v Rscript >/dev/null
 Rscript -e 'stopifnot(requireNamespace("logistf", quietly=TRUE)); if(as.character(packageVersion("logistf"))!="1.26.1") stop("Use validated logistf 1.26.1")'
-for archive in Okeke_Complete_Reanalysis.zip Okeke_Stage6_Consistency_Audit.zip Okeke_Stage6_Addendum.zip Okeke_Stage7_PreFreeze.zip; do
-  test -f "$archives/$archive" || { echo "Missing archive: $archive" >&2; exit 1; }
-  unzip -q "$archives/$archive" -d "$work"
+# Prefer an existing extracted input; otherwise use its original ZIP.
+for name in Okeke_Complete_Reanalysis Okeke_Stage6_Consistency Okeke_Stage6_Addendum Okeke_Stage7_PreFreeze; do
+  archive="$name.zip"
+  if [ "$name" = Okeke_Stage6_Consistency ]; then archive=Okeke_Stage6_Consistency_Audit.zip; fi
+  if [ -d "$inputs/$name" ]; then
+    printf 'Copying extracted input: %s\n' "$name"
+    cp -R "$inputs/$name" "$work/"
+  elif [ -f "$inputs/$archive" ]; then
+    printf 'Extracting archive: %s\n' "$archive"
+    unzip -q "$inputs/$archive" -d "$work"
+  else
+    echo "Missing input: $name or $archive in $inputs" >&2
+    exit 1
+  fi
+  test -d "$work/$name" || { echo "Unexpected archive layout: $name" >&2; exit 1; }
 done
 cd "$work"
 Rscript "$repo/code/profile_validation/06_profile_validation.R" Okeke_Complete_Reanalysis Okeke_Stage6_Consistency

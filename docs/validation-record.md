@@ -19,6 +19,10 @@ The count represents coefficient comparisons, including repeated contrasts, not 
 
 Source evidence: Okeke_Stage6_Complete_R_Validation.zip (113), Okeke_Stage6_Addendum_R_Validation.zip (25), Okeke_Stage7_R_Validation.zip (7). See scripts/revalidate_local.sh to rerun locally. The original statistical validation is distinct from testing a fresh GitHub checkout.
 
+### Local GitHub-checkout reproduction — 10 December 2026
+
+The repository maintainer cloned the repository, confirmed a clean working tree on main, and passed the 25-source manifest and Python syntax check. The three R validation scripts were then invoked directly from the checkout using private copies of the extracted analytical inputs. The maintainer supplied terminal output showing 113 principal, 25 additional and 7 final coefficient comparisons passed, all within the scripted numerical tolerances, with zero recorded warnings. R 4.6.1 and logistf 1.26.1 were confirmed. These results repeat the existing 145 checks; they do not represent additional independent contrasts. The archived input data and detailed local output are not distributed. This is evidence from the reported local execution, not a rerun from the raw SAV file or an independent external audit.
+
 ## Publication-table reproducibility
 
 9 December 2026: the recovered 09_prepare_tables.py was executed in a fresh local workspace with copies of the frozen base, validated reporting and final table-reference archives. All 290 assertions passed, four Word table collections were generated, and all 22 display CSVs matched the frozen references byte for byte. Word file binary identity was not tested (document metadata may differ). The table regeneration depends on previously prepared validated inputs; it does not establish complete raw-to-report automation.
@@ -29,4 +33,4 @@ The initial 34-file source import was verified by comparing Git blob hashes with
 
 ## Outstanding
 
-Three exact final figure-generation sources, a fully consolidated raw-data-to-validated-reporting step, full dependency locking, independent clean-checkout execution and study-team release approval. No restricted participant data or result tables are included here.
+Three exact final figure-generation sources, a fully consolidated raw-data-to-validated-reporting step, full dependency locking, clean-checkout publication-table and figure regeneration, testing the revised dual-input wrappers and study-team release approval. No restricted participant data or result tables are included here.
