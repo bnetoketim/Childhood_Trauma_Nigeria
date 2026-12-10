@@ -18,10 +18,10 @@ The study comprised 168 adults (84 psychiatric cases and 84 screen-negative gene
 
 | Component | Status |
 | --- | --- |
-| Original analytical sources | 25 scripts preserved with archive-level provenance and SHA-256 fingerprints |
+| Original analytical sources | 26 scripts preserved with archive-level provenance and SHA-256 fingerprints |
 | Independent statistical validation | 145 coefficient checks passed in the original validation and again from a local GitHub checkout on 10 December 2026; zero recorded warnings, including repeat checks |
 | Publication table audit | 290 assertions passed and 22 regenerated display CSVs byte-identical to frozen references, repeated from the local GitHub checkout on 10 December 2026 |
-| Final figure source | Six of nine selected figure scripts recovered; three exact final plotting sources outstanding |
+| Final figure source | Candidate generation for all nine figures; eight rendered in the setup environment, four pixel-identical to approved PNGs; final heatmap and macOS review pending |
 | Fully automated raw-to-publication workflow | Not yet verified |
 | Data access, licence and permanent archive | Subject to study-team and institutional approval |
 
@@ -50,6 +50,19 @@ bash scripts/rebuild_tables_local.sh /path/to/authorised/inputs /path/to/new/pri
 ```
 
 These commands require new output directories outside the Git checkout. See the [execution guide](docs/execution-guide.md) for prerequisites, input names, the historical reconstruction route and limitations. The wrappers prefer existing extracted directories to ZIP files.
+
+## Publication figure reproduction
+
+Use a separate figure environment outside the checkout; do not modify the validated table environment.
+
+```bash
+python3 -m venv /private/okeke-figure-env
+source /private/okeke-figure-env/bin/activate
+python -m pip install -r requirements-figures.txt
+python scripts/reproduce_figures_local.py --project-root /private/study --output /private/new-figure-run
+```
+
+The runner uses authorised extracted or archived figure inputs, saves candidate figures and side-by-side comparisons outside Git, and records source/input/output fingerprints. Consult [figure provenance](docs/figure-register.md) and the execution guide for required directory layout and limitations. The three reconstructed final layouts are explicitly distinguished from recovered archived sources; their final equivalence is not yet established.
 
 ## Repository navigation
 

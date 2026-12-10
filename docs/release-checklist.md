@@ -14,7 +14,9 @@
 ## Required before claiming complete reproducibility
 
 - [x] Locate the original local polished Figure 1 source and earlier P2 plotting sources; record source inventory and capture local environment inventories.
-- [ ] Recover or reconstruct and verify the exact final plotting sources for psychiatric case Figure 1 and circumstances Figures 1 and 2.
+- [x] Recover and checksum-verify the original P1 Figure 1 source; preserve both original earlier P2 sources and construct candidate final-layout adaptations.
+- [x] Render eight selected figure candidates in the setup environment; four PNGs match exactly.
+- [ ] Complete P2 Figure 2 rendering and verify all selected layouts on macOS, including reconstructed figures.
 - [ ] Regenerate all nine selected figures and compare numerical encodings, intervals, labels and colour mappings against approved artwork.
 - [ ] Consolidate the transition from raw reconstruction to validated reporting tables without frozen intermediate results.
 - [ ] Lock the full R and Python environments and verify clean-checkout execution on an authorised machine.

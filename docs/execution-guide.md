@@ -6,7 +6,7 @@ Run restricted analyses only on an authorised local machine. Keep all inputs and
 
 ## Environment
 
-See software-environment.md. The known numerical validation environment was R 4.6.1 and logistf 1.26.1. The recovered Python scripts require Python 3.13.5 and the packages listed in requirements.txt. For publication-table reproduction, requirements-table-test.txt records the direct versions used in the successful regeneration test. These lists are not complete transitive dependency locks.
+See software-environment.md. The known numerical validation environment was R 4.6.1 and logistf 1.26.1. The recovered Python scripts require Python 3.13.5 and the packages listed in requirements.txt. For publication-table reproduction, requirements-table-test.txt records the direct versions used in the successful regeneration test. The macOS table package inventory is additionally preserved in requirements-table-macos-lock.txt (reported pip freeze --all); it is not a hash-locked or cross-platform environment specification.
 
 ## A. Verify the repository without clinical data
 
@@ -68,4 +68,14 @@ The later profile-reference Python and R scripts in code/profile_validation/, co
 
 ## E. Figures
 
-Consult figure-register.md for selected artwork and exact source availability. Copy the appropriate original script into a private scratch folder with the corresponding archived CSV inputs. Do not commit input or output files, including individual-score files. The earlier-palette scripts are not the final selected artwork. All nine final figures need a documented regeneration/comparison before a full reproducibility claim.
+Use a separate Python environment to preserve the successful table environment. From the repository root:
+
+    python3 -m venv /private/okeke-figure-env
+    source /private/okeke-figure-env/bin/activate
+    python -m pip install -r requirements-figures.txt
+    python -m pip check
+    python scripts/reproduce_figures_local.py --project-root /private/study --output /private/new-figure-run
+
+The project root is the local study directory containing R_analysis, Prism_analysis, Archive/Archive and Manuscript_1. The runner expects the original named input files in those directories, or the corresponding ZIP archives (see SPECS in the runner). P1 reference artwork is the V2 manuscript package; P2 reference artwork is from the validated reporting package. The profile-likelihood P2 S1 reference/input is not the earlier Wald-based Option E archive. Use --figure P1_Fig1 (repeat for several figures) for a targeted run.
+
+Only the named required input members are copied into the new private output directory; all source archives and original results remain unchanged. The runner uses the archived source and documented scratch-only adaptations, and saves PNG, PDF and TIFF candidates, paired reference/candidate PNGs and figure_render_report.json. Four selected PNGs matched exactly in the setup environment; four others rendered with differences requiring review. Full execution with cmcrameri and review of all nine figures on macOS are pending. The figure inputs are frozen intermediate data, not independently recomputed from raw SPSS data by this runner. See figure-register.md for source and adaptation provenance. Do not upload the output directory, individual-score inputs, images or unreviewed reports to GitHub.

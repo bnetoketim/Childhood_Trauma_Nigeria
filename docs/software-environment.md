@@ -34,4 +34,6 @@ Exact R package inventories remain in the archived session records. Original fig
 
 Recommended practice: preserve sessionInfo(), pip freeze, platform, and commit hash with each authorised rerun. Do not store private directory names or clinical results in public logs.
 
-On 10 December 2026, the maintainer confirmed creation of local Python package/version, R session/package and Git commit inventories outside the Git checkout before figure dependency installation. The files' existence was reported; their full contents have not yet been audited. No private paths or participant records are included in the repository.
+On 10 December 2026, the maintainer confirmed creation of local Python package/version, R session/package and Git commit inventories outside the Git checkout before figure dependency installation. The maintainer subsequently supplied the complete Python pip freeze --all output; it is preserved verbatim (apart from an explanatory comment) in requirements-table-macos-lock.txt. The R inventory contents have not yet been audited. No private paths or participant records are included in the repository.
+
+The figure candidate environment is separate (requirements-figures.txt). Direct versions: NumPy 2.3.5, pandas 2.2.3, SciPy 1.17.0, statsmodels 0.14.6, Matplotlib 3.10.8 and Pillow 12.3.0; cmcrameri 1.9 is selected for the pending heatmap test (see https://pypi.org/project/cmcrameri/1.9/). These are test targets, not a claim of complete historical environment identity. Capture the full figure environment after macOS testing.

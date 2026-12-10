@@ -61,3 +61,7 @@ work/
 .env.*
 renv/library/
 renv/staging/
+
+!requirements-figures.txt
+!requirements-table-macos-lock.txt
+.venv_*/

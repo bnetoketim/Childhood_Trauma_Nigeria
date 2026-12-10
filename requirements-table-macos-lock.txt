@@ -1,0 +1,15 @@
+# Reported pip freeze --all, macOS arm64 Python 3.13.7, 10 December 2026.
+# Version inventory, not a hash-locked cross-platform environment.
+lxml==6.2.1
+numpy==2.3.5
+packaging==26.4
+pandas==2.2.3
+patsy==1.0.3
+pip==26.3
+python-dateutil==4.0.0
+python-docx==1.2.0
+pytz==2026.6
+scipy==1.17.0
+statsmodels==0.14.6
+typing_extensions==4.16.0
+tzdata==2026.6

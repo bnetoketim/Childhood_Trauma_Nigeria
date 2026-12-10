@@ -31,10 +31,16 @@ The repository maintainer cloned the repository, confirmed a clean working tree 
 
 The maintainer supplied terminal evidence of a successful run of `scripts/rebuild_tables_local.sh` using extracted analytical inputs and a dedicated macOS arm64 Python 3.13.7 virtual environment. All five direct dependencies matched `requirements-table-test.txt`; pip reported no broken requirements. The runner completed all 290 assertions, regenerated four Word table collections, and confirmed byte-for-byte identity of all 22 display CSVs against frozen references. This repeats the prior table-generation test using the GitHub checkout. Word binary equivalence was not tested. The run used frozen intermediate inputs, not a new reconstruction from raw SPSS data. See software-environment.md for the reported installed versions. Full environment export and figure-generation tests remain outstanding.
 
+## Figure rendering and source recovery — 10 December 2026
+
+The maintainer supplied matching local and archived checksums for the original P1 Figure 1 plotting script; the recovered 2,729-byte source matched the SHA-256 fingerprint. The two earlier P2 source checksums also match the repository manifest. The archived source was added without editing it. The approved reference artwork was inspected, and three candidate final-layout adaptations were prepared separately. P1 Figure 3 and 4 label updates were applied only to scratch copies.
+
+In the setup environment (Python 3.13.5, Matplotlib 3.10.8 and Pillow 12.3.0), eight of nine selected figure candidates rendered from authorised archived inputs. Four (P1 Figures 2, S1 and S2; P2 Figure S1) were byte-identical PNGs and matched decoded RGB pixels. P1 Figures 3 and 4 reproduced the revised labels and appeared consistent on paired visual review; they differed at pixel level. Reconstructed P1 Figure 1 and P2 Figure 1 were rendered and visually compared; additional checks confirmed Wilson intervals and descriptive counts/proportions/differences, respectively. Final layout equivalence requires maintainer review. The P2 Figure 2 heatmap was not rendered in this environment because cmcrameri was unavailable. The original palette endpoints were confirmed against the published v1.9 lajolla source. Full heatmap and macOS reproduction remain outstanding. No data or figure images are distributed here.
+
 ## Source integrity
 
 The initial 34-file source import was verified by comparing Git blob hashes with the original local package. All 34 matched. The 25 recovered R/Python scripts were independently checked against the SHA-256 provenance manifest; all Python sources passed syntax parsing. R execution was not repeated in the repository setup environment because R was unavailable.
 
 ## Outstanding
 
-Three exact final figure-generation sources, a fully consolidated raw-data-to-validated-reporting step, full dependency locking, clean-checkout figure regeneration, testing the revised dual-input R wrapper (the table wrapper passed on macOS) and study-team release approval. No restricted participant data or result tables are included here.
+Complete heatmap execution and figure review, a fully consolidated raw-data-to-validated-reporting step, full dependency locking, clean-checkout figure regeneration, testing the revised dual-input R wrapper (the table wrapper passed on macOS) and study-team release approval. No restricted participant data or result tables are included here.

@@ -2,6 +2,9 @@
 
 ## Unreleased — 10 December 2026
 
+- Imported the checksum-verified original P1 Figure 1 source (26 archived sources total), added explicit figure layout adaptations and a private-workspace figure runner with reference comparison. Eight candidates rendered in the setup environment; four matched approved PNGs exactly. Heatmap execution and final macOS review remain pending.
+- Preserved the maintainer's complete reported macOS table package inventory and added separate figure test requirements.
+
 - Recorded local figure-source inventory and environment snapshot creation; original polished P1 Figure 1 source located, with final rendering equivalence still pending. P2 Option E archive contains no listed plotting code.
 
 - Recorded successful macOS GitHub-checkout table reproduction (290 assertions, 22 byte-identical CSVs, four Word table collections) and the reported Python dependency versions.
