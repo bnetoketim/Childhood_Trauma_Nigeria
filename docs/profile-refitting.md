@@ -28,3 +28,7 @@ The references directory contains the existing extracted Okeke_Stage6_Consistenc
 ## Evidence and limitations
 
 In the setup environment, all 145 fresh Python contrasts passed frozen comparison using the archived reconstructed dataset. R was not available there; the combined runner on the actual SAV-derived reconstruction is not yet tested. A successful local run will establish the link from SAV-derived records to the newly refitted profile contrasts and independent R results. It will not yet regenerate all final descriptive/diagnostic tables, plotting inputs, or publication files. The next maintained workflow must generate those from fresh data and estimates without substituting frozen reporting intermediates.
+
+## Local SAV-derived refitting completed — 10 December 2026
+
+The maintainer supplied terminal evidence that the maintained runner refitted all seven contrast families from the verified SAV-derived dataset and reproduced 145/145 frozen Python profile comparisons and 145/145 independent logistf comparisons. No warnings were recorded and no paired models fitted. BH significance classifications were preserved. These are repeated comparisons of the same contrast families, not 290 distinct models. Continue with the fresh reporting-table gate; the figure-input pipeline remains separate.

@@ -23,7 +23,9 @@
 - [x] Prepare raw-source reconstruction gate and test its Python reconstruction on the original coded export (168 × 47 exact agreement).
 - [x] Execute the actual original SAV import and reconstruction gate locally; all 168 × 47 values and missingness agree exactly, original row order retained (maintainer-supplied evidence).
 - [x] Prepare fresh seven-family profile refitting; all 145 Python contrasts passed frozen comparison in the setup environment.
-- [ ] Execute fresh profile refitting using the local SAV-derived reconstruction and independently validate all 145 contrasts with logistf.
+- [x] Execute fresh profile refitting using the local SAV-derived reconstruction and independently validate all 145 contrasts with logistf; 145/145 Python and 145/145 R comparisons passed, zero recorded warnings.
+- [x] Prepare reporting-table assembly; proxy integration test using archived R outputs passed 290 assertions and 22 byte comparisons.
+- [ ] Execute fresh SAV-derived reporting-table assembly including original R bootstrap and crude GLM; confirm all display tables.
 - [ ] Consolidate the transition from raw reconstruction to validated reporting tables without frozen intermediate results.
 - [ ] Lock the full R and Python environments and verify clean-checkout execution on an authorised machine.
 - [x] Confirm that the revised dual-input table wrapper executes successfully with authorised extracted inputs on macOS.

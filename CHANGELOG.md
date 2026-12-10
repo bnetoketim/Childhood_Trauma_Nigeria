@@ -2,6 +2,8 @@
 
 ## Unreleased — 10 December 2026
 
+- Recorded successful SAV-derived profile refitting and independent R validation (145/145 each, zero warnings, no paired fits). Added fresh reporting-table assembly; proxy integration test with archived R results passed 290 assertions and 22 byte comparisons. Local R diagnostic and fresh-table execution pending.
+
 - Recorded successful original SAV reconstruction: 168 × 47 exact value/missingness agreement and identical row order, foreign 0.8.91. Added fresh profile-refitting runner; all 145 Python comparisons passed in the setup environment. Local SAV-derived refitting and independent R validation pending.
 
 - Recorded completion of the Mac figure-input audit: all nine fingerprint sets and all five numerical comparisons passed. Added a maintained original SAV reconstruction gate; coded-export projection test reproduced all 168 records and 47 columns exactly, actual SAV import pending.
