@@ -29,4 +29,4 @@ Acceptance requires matching sample sizes and significance classifications, agre
 
 ## Validation
 
-All 145 fresh Python contrasts and 145 independent R comparisons passed using SAV-derived records, including the integrated execution of 11 December 2026. These comparisons validate the computed quantities, not the absence of measurement error, confounding or other scientific limitations.
+All 145 fresh Python contrasts and 145 independent R comparisons passed using SAV-derived records, including the integrated execution. These comparisons validate the computed quantities, not the absence of measurement error, confounding or other scientific limitations.
