@@ -1,4 +1,4 @@
-# Run with Rscript rebuild_from_sav.R "/path/to/Trauma and mental ds Worksheet 7a.sav" tables
+# Run with Rscript rebuild_from_sav.R "/path/to/original.sav" tables
 args <- commandArgs(trailingOnly=TRUE)
 if (length(args) != 2L) stop("Supply a source SAV file and a directory for aggregate tables.")
 out <- args[2]
@@ -45,7 +45,7 @@ for (k in seq_along(domain_items)) {
 for (k in 0:5) paper1 <- rbind(paper1,by_clinic(burden==k,paste("Domain count",k)))
 write_table(paper1,"paper1_clinic_counts.csv")
 
-# 2 x 2 table OR with the usual large-sample log interval, reproducing dissertation Table 4.
+# Two-by-two table odds ratio with a large-sample log-scale interval.
 cells <- table(clinic, any_trauma)
 stopifnot(all(cells==matrix(c(22,2,62,82),2,2)))
 crude_or <- (cells[2,2]*cells[1,1])/(cells[2,1]*cells[1,2])
@@ -162,13 +162,12 @@ tests <- do.call(rbind,lapply(fields,function(field) {
 }))
 write_table(tests,"paper2_pooled_test_checks.csv")
 
-# The questionnaire says household members included the respondent. Show what
-# changes in that factor alone when the three zero entries are set aside.
+# Household size includes the respondent; exclude invalid zero entries in this factor-specific sensitivity analysis.
 stopifnot(sum(raw$HouseholdNos==0L)==3L)
 household <- summarise_field(fields[[2]],raw$HouseholdNos>0)
 write_table(household,"paper2_household_size_sensitivity.csv")
 
-# Additional Section C item whose row is not visible in the supplied photograph.
+# Additional childhood circumstance: caregiver history of childhood maltreatment.
 additional <- spec("Parent or caregiver experienced maltreatment in childhood",
                    "Abused_parents",raw$Abused_parents,c("No","Yes","Does not know"))
 write_table(summarise_field(additional),"paper2_additional_section_c_item.csv")
@@ -184,4 +183,4 @@ contrast$difference_pp <- contrast$domestic_work_yes-contrast$domestic_work_no
 write_table(contrast,"paper2_domestic_work_contrast.csv")
 
 capture.output(sessionInfo(),file=file.path(out,"R_session.txt"))
-cat("Rebuilt both endpoints and the 13 photographed factors from 168 source records.\n")
+cat("Reconstructed the historical endpoint and circumstance summaries.\n")

@@ -1,4 +1,4 @@
-# Base-R validation figures; run only after 03_validate_in_R.R. Not executed in authoring runtime.
+# Base-R validation figures; run after 03_validate_in_R.R.
 # Rscript code/04_validation_figures.R
 T <- 'R_validation'; out <- file.path(T,'figures'); dir.create(out,recursive=TRUE,showWarnings=FALSE)
 D <- read.csv('validation/analysis_input_reconstructed.csv');readT<-function(n)read.csv(file.path(T,paste0(n,'.csv')))

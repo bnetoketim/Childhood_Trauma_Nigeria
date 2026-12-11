@@ -1,4 +1,4 @@
-# Stage 6 independent validation with established logistf package.
+# Independent validation using logistf.
 # Rscript 06_profile_validation.R ORIGINAL_ANALYSIS_ROOT STAGE6_ROOT
 # No pair-based models; reads the previously raw-SAV-validated derived dataset.
 args <- commandArgs(trailingOnly=TRUE)
@@ -45,5 +45,5 @@ summary <- rbind(validate('P1_domain_profile_robustness','P1'),validate('P2_any_
 write.csv(summary,file.path(out,'profile_validation_summary.csv'),row.names=FALSE)
 capture.output(sessionInfo(),file=file.path(out,'R_session.txt'))
 print(summary,row.names=FALSE)
-if(!isTRUE(all(summary$all_pass))) { cat('Review numerical differences or warnings before analysis freeze.\n'); quit(status=1) }
-cat('All 113 profile checks agree without recorded warnings. Review before freeze.\n')
+if(!isTRUE(all(summary$all_pass))) { cat('Profile validation failed: numerical discrepancy or recorded warning.\n'); quit(status=1) }
+cat('All 113 profile checks agree without recorded warnings.\n')

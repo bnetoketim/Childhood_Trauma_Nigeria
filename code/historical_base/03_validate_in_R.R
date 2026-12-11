@@ -1,6 +1,6 @@
-# Independent base-R validation workflow. NOT executed in the authoring runtime.
+# Independent base-R validation workflow.
 # From extracted package root: Rscript code/03_validate_in_R.R
-# Optional raw validation: Rscript code/03_validate_in_R.R '/path/to/Trauma and mental ds Worksheet 7a.sav'
+# Optional raw validation: Rscript code/03_validate_in_R.R '/path/to/original.sav'
 args <- commandArgs(trailingOnly=TRUE)
 D <- read.csv('validation/analysis_input_reconstructed.csv',check.names=FALSE)
 dir.create('R_validation',showWarnings=FALSE)

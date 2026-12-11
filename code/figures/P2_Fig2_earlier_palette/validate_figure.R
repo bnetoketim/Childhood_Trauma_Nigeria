@@ -1,5 +1,5 @@
 # Run from this extracted package directory:
-# Rscript validate_figure.R '/path/to/Trauma and mental ds Worksheet 7a.sav'
+# Rscript validate_figure.R '/path/to/original.sav'
 # Or pass the reconstructed original-variable CSV (source.csv).
 args <- commandArgs(trailingOnly=TRUE)
 if(length(args)!=1L) stop('Supply the original SAV or original-variable CSV path.')

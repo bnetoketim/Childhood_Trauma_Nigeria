@@ -1,4 +1,4 @@
-# Run from ~/Documents/Dr_Okeke/R_analysis. Does not modify Stage 6.
+# Validate final profile contrasts in a separate local output directory.
 args <- commandArgs(trailingOnly=TRUE)
 stopifnot(length(args)==2, requireNamespace('logistf', quietly=TRUE))
 D <- read.csv(file.path(args[1],'validation','analysis_input_reconstructed.csv'))
@@ -20,4 +20,4 @@ z$all_pass <- z$numeric_pass & z$warnings==''
 write.csv(z,file.path(out,'P1_final_profile_logistf.csv'),row.names=FALSE)
 write.csv(data.frame(contrasts=nrow(z),numeric_pass=sum(z$numeric_pass),warnings=sum(z$warnings!=''),all_pass=all(z$all_pass)),file.path(out,'summary.csv'),row.names=FALSE)
 writeLines(c(capture.output(sessionInfo()),paste('logistf',packageVersion('logistf'))),file.path(out,'R_session.txt'))
-print(z[c('contrast','R_OR','R_low95','R_high95','R_p','all_pass')]); if(!all(z$all_pass)) stop('Review failed checks before freeze.')
+print(z[c('contrast','R_OR','R_low95','R_high95','R_p','all_pass')]); if(!all(z$all_pass)) stop('Final profile validation failed.')
