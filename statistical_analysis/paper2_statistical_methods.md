@@ -22,7 +22,7 @@ Repeat the 18 contrasts separately for each of the five binary domain indicators
 
 ## Inference and interpretation
 
-Report adjusted odds ratios, pointwise 95% penalised profile-likelihood intervals and penalised likelihood-ratio p-values. Apply Benjamini–Hochberg correction separately to the 18 primary composite contrasts, all 90 exploratory domain contrasts as one family, and the 18 four-domain sensitivity contrasts. Significance uses unrounded q-values strictly below 0.05.
+Report adjusted odds ratios, pointwise 95% penalised profile-likelihood intervals and penalised likelihood-ratio p-values. Apply Benjamini-Hochberg correction separately to the 18 primary composite contrasts, all 90 exploratory domain contrasts as one family, and the 18 four-domain sensitivity contrasts. Significance uses unrounded q-values strictly below 0.05.
 
 Sparse categories and wide intervals require caution. Clinical-group adjustment estimates conditional associations within this selected clinical sample; it does not recover population prevalence, incidence or causal effects. See [study design](study_design.md).
 
