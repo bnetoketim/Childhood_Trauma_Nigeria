@@ -1,8 +1,8 @@
 # Study design and analytical population
 
-The source study comprises 84 psychiatric cases and 84 screened general outpatient controls. The participant is the analytical unit. Clinical groups were matched by age and sex at group level; identifiers were assigned subsequently and do not establish individually recruited matched pairs. The final case–control analyses therefore use unconditional regression adjusted for age and sex. Identifiers serve for linkage and quality control, not paired inference.
+The source study comprises 84 psychiatric cases and 84 screened general outpatient controls. The participant is the analytical unit. Clinical groups were matched by age and sex at group level; identifiers were assigned subsequently and do not establish individually recruited matched pairs. The final case-control analyses therefore use unconditional regression adjusted for age and sex. Identifiers serve for linkage and quality control, not paired inference.
 
-| | Case–control investigation | Childhood circumstance investigation |
+| | Case-control investigation | Childhood circumstance investigation |
 | --- | --- | --- |
 | Population | Both clinical groups | Same pooled clinical sample |
 | Outcome | Psychiatric case status | At least one CTQ-SF domain meeting the study threshold |
