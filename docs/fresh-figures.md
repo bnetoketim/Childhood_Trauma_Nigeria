@@ -13,3 +13,7 @@ Preparation test: all 13 input comparisons passed using archived reconstructed r
 ## Local fresh figure generation completed
 
 The maintainer supplied terminal evidence of successful local generation of all 13 new plotting inputs and all nine figures from the verified SAV reconstruction and fresh reporting results. All 13 comparisons passed. Four decoded PNGs matched the approved artwork exactly (P1 Figures 2, S1, S2 and P2 Figure S1), the same four as in the frozen-input run. The other five rendered successfully with raster differences. Matching comparison statuses do not by themselves establish that the new candidates match the previously reviewed candidates. The integrated runner performs a direct decoded RGB comparison with that prior run. Approved artwork remains unchanged.
+
+## Integrated candidate comparison — 11 December 2026
+
+All nine freshly rendered PNGs exactly matched the previously reviewed candidates in decoded RGB pixels during the successful master execution. Both runs passed all nine fingerprint sets. Four candidates matched approved artwork exactly, while the other five retain the previously reviewed, scientifically acceptable graphical differences. No additional visual review was flagged relative to the reviewed candidates. No approved artwork was replaced; PDF/TIFF equivalence is not claimed.

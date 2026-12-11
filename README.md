@@ -25,8 +25,8 @@ The study comprised 168 adults (84 psychiatric cases and 84 screen-negative gene
 | Raw-data reconstruction | Original SAV reconstructed on macOS on 10 December 2026; all 168 × 47 values and missingness agree exactly, same row order |
 | Fresh profile refitting | Local SAV-derived model refitting passed on 10 December 2026: 145/145 Python frozen comparisons and 145/145 independent R comparisons; zero warnings |
 | Fresh reporting tables | Local SAV-derived reporting passed: 290/290 assertions, 22/22 byte-identical display CSVs, four Word collections |
-| Fresh figure inputs | Local SAV-derived figure generation passed: 13/13 input comparisons, nine figures rendered, four exact decoded PNG matches to approved artwork; five raster differences remain |
-| Fully automated raw-to-publication workflow | Four successive gates passed locally; single-command runner prepared and tested with synthetic stubs, real integrated run pending |
+| Fresh figure inputs | Local SAV-derived figure generation passed: 13/13 input comparisons, nine figures rendered, four exact decoded PNG matches to approved artwork; all nine candidates match the previously reviewed candidate run exactly in the integrated test |
+| Fully automated raw-to-publication workflow | Single-command execution passed on authorised macOS machine on 11 December 2026, at commit `2e6d16f6cebc5838cf993314559ce622cf09a94d`; all nine candidate PNGs exactly match the previously reviewed candidates |
 | Data access, licence and permanent archive | Subject to study-team and institutional approval |
 
 See the [validation record](docs/validation-record.md) and [release checklist](docs/release-checklist.md) for the distinction between verified results and pending repository work.
@@ -41,7 +41,9 @@ cd Childhood_Trauma_Nigeria
 python3 scripts/check_code.py
 ```
 
-To repeat the independently validated statistical comparisons, use the original restricted archives or their extracted directories in authorised local storage:
+For the validated complete SAV-to-publication workflow, follow the [integrated execution instructions](docs/integrated-pipeline.md). This is the preferred route for an authorised reproducibility run. It requires the restricted original SAV, existing comparison packages and reviewed figure run, and both validated environments. Reference files are used for checks only, not to construct new estimates.
+
+To repeat the earlier independently validated statistical comparisons from frozen inputs, use the original restricted archives or their extracted directories in authorised local storage:
 
 ```bash
 bash scripts/revalidate_local.sh /path/to/authorised/inputs /path/to/new/private/validation
@@ -70,7 +72,7 @@ The runner uses authorised extracted or archived figure inputs, saves candidate 
 
 ## Source-to-input reconstruction
 
-The maintained entry point reads an authorised local original SPSS file, reconstructs the analytical input using the archived pre-model logic, and compares all reconstructed values with the frozen reference. See [raw reconstruction gate](docs/raw-reconstruction.md). It does not fit historical paired models or use the frozen reference to construct values. The actual original SAV gate passed on macOS. All four successive SAV-derived gates have passed locally. The [integrated pipeline](docs/integrated-pipeline.md) now orchestrates these gates and compares the new figure candidates against the previously reviewed local run. A real single-command execution remains pending.
+The maintained entry point reads an authorised local original SPSS file, reconstructs the analytical input using the archived pre-model logic, and compares all reconstructed values with the frozen reference. See [raw reconstruction gate](docs/raw-reconstruction.md). It does not fit historical paired models or use the frozen reference to construct values. The actual original SAV gate passed on macOS. All four successive SAV-derived gates have passed locally. The [integrated pipeline](docs/integrated-pipeline.md) now orchestrates these gates and compares the new figure candidates against the previously reviewed local run. The single-command execution passed on 11 December 2026. See the [integrated validation record](docs/validation-record.md#integrated-local-execution--11-december-2026).
 
 ## Repository navigation
 

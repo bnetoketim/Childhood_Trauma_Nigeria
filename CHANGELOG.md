@@ -2,6 +2,8 @@
 
 ## Unreleased — 11 December 2026
 
+- Recorded successful integrated original-SAV-to-publication execution at commit `2e6d16f6cebc5838cf993314559ce622cf09a94d`: exact reconstruction, 145/145 fresh Python and independent R checks, zero warnings, 290 assertions, 22 byte-identical CSVs, four Word collections, 13 plotting inputs, nine renders and nine exact decoded RGB matches to previously reviewed candidates. Actual environment inventories saved privately. No analysis code or approved manuscript artwork changed.
+
 - Recorded successful fresh figure generation (13 input comparisons, nine renders, four exact decoded PNG matches to approved artwork). Added single-command pipeline orchestration, private environment capture and candidate-to-candidate comparison. Synthetic orchestration success/failure tests passed; actual integrated local execution pending.
 
 - Recorded successful fresh SAV-derived reporting (290 assertions, 22 byte-identical CSVs, four Word collections). Added fresh plotting-input construction and explicit no-fallback fresh rendering mode; all 13 input comparisons passed using archived records/reporting as test inputs. Actual fresh local rendering pending.
@@ -32,4 +34,4 @@
 - Retested final publication table generation (290 passing assertions; 22 byte-identical display CSVs).
 - Added local execution guidance, data-governance rules, citation guidance and pre-release checklist.
 
-No public release, software licence, permanent DOI or full raw-to-publication execution claim has been made.
+The integrated raw-to-publication execution has now passed on the authorised machine, with comparison references retained for validation. No public release, software licence or permanent DOI has been approved.

@@ -30,11 +30,12 @@
 - [x] Prepare fresh plotting-input construction; 13/13 archived-input comparisons passed in a preparation test.
 - [x] Execute fresh plotting-input construction and all nine renderings locally; 13/13 comparisons passed and nine candidates rendered (maintainer-supplied evidence).
 - [x] Prepare a single-command runner and test sequencing/fail-stop behaviour with synthetic stubs.
-- [ ] Directly compare newly generated candidate PNGs against the previously reviewed local run; review differences if present.
-- [ ] Consolidate and verify a single-command end-to-end run.
-- [ ] Lock the full R and Python environments and verify clean-checkout execution on an authorised machine.
+- [x] Directly compare newly generated candidate PNGs against the previously reviewed local run: 9/9 decoded RGB comparisons exactly identical, no additional visual review flagged (maintainer-supplied terminal evidence).
+- [x] Consolidate and verify a single-command end-to-end run on 11 December 2026 at commit `2e6d16f6cebc5838cf993314559ce622cf09a94d`; all four computational gates and candidate comparison passed.
+- [x] Verify execution from a clean checkout on an authorised machine and capture both Python inventories, R session/package inventory and Git commit.
+- [ ] Review the captured package inventories and document version specifications; independent recreation of the full environments and hash locking remain unverified.
 - [x] Confirm that the revised dual-input table wrapper executes successfully with authorised extracted inputs on macOS.
-- [ ] Test the revised dual-input R wrapper itself; the three underlying R scripts have already passed from the checkout.
+- [ ] Optional legacy compatibility test: revised dual-input R wrapper itself; the three underlying R scripts passed through the integrated fresh-profile workflow. This is not a remaining gate for the validated master runner.
 - [ ] Resolve outstanding author queries and verify final manuscript/table/figure consistency.
 
 ## Required before public archival release

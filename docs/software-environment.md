@@ -45,3 +45,7 @@ The installation transcript records all seven direct dependencies matching requi
 The original SAV reconstruction passed on macOS using R foreign 0.8.91 (maintainer-supplied terminal evidence). The fresh profile refitting runner requires the already validated table environment and logistf 1.26.1; no additional Python dependencies are needed.
 
 The master pipeline records `pip freeze --all`, Python and platform information for both environments, the R session and installed package inventory, and the checkout commit under the private run directory. The runner preflights direct Python dependency versions and R 4.6.1, foreign 0.8.91 and logistf 1.26.1. These captures are environment inventories, not complete hash-locked or independently recreated environments.
+
+## Integrated execution environment — 11 December 2026
+
+The maintainer reported a successful integrated run at commit `2e6d16f6cebc5838cf993314559ce622cf09a94d`, including successful checks of both Python environments and the required R, foreign and logistf versions. Actual environment inventories and the commit were saved in the private run. Their full contents have not yet been inspected here. Use these captured inventories for the final version specifications, keeping private paths and any sensitive information out of the repository. A version inventory is not a hash-locked installation or evidence of independently recreating the complete environment.

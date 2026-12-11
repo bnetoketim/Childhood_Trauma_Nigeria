@@ -101,3 +101,5 @@ The fresh SAV-derived reporting gate passed locally on 10 December 2026. Continu
 ## G. Integrated local execution
 
 All four successive SAV-derived gates have passed on the authorised machine. See [integrated-pipeline.md](integrated-pipeline.md) for the master runner, explicit environment executables, reference inputs, private outputs and candidate comparison. The master orchestration passed synthetic stub tests, but the actual single-command run is not yet verified.
+
+The master run subsequently passed on 11 December 2026 at commit `2e6d16f6cebc5838cf993314559ce622cf09a94d`. The integrated runner is now the preferred authorised analysis route. All four stages and all nine decoded candidate comparisons passed. The earlier frozen-input wrappers remain available for provenance and targeted checks.

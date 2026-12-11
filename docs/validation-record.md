@@ -85,10 +85,31 @@ The maintainer reported a successful fresh-input run: 13/13 newly generated plot
 
 A maintained master entry point orchestrates the four already validated gates in new subdirectories, preflights the installed direct dependencies and recorded R versions, captures actual local environment inventories, checks the reconstruction lineage and final counts, and compares candidate PNGs with the previously reviewed figure run. Python syntax checks and synthetic stub-based orchestration tests passed, including a deliberate failed profile stage which stopped downstream execution. No real R or original SAV was used in these synthetic orchestration tests. The actual single-command local execution is pending. See integrated-pipeline.md.
 
+## Integrated local execution — 11 December 2026
+
+The maintainer supplied a terminal transcript from the clean macOS checkout of commit [2e6d16f6cebc5838cf993314559ce622cf09a94d](https://github.com/bnetoketim/Childhood_Trauma_Nigeria/commit/2e6d16f6cebc5838cf993314559ce622cf09a94d). Both environment dependency checks, the 26-source integrity check and tracked-file policy passed. The master invocation completed all four computational stages and the final candidate comparison.
+
+| Check | Result |
+| --- | --- |
+| Reconstruction | 168 records × 47 variables; exact values and missingness, identical row order |
+| Fresh Python contrast comparisons | 145/145 |
+| Independent R logistf comparisons | 145/145; zero recorded warnings |
+| Publication table assertions | 290/290 |
+| Publication display CSVs | 22/22 byte-identical |
+| Word table collections | 4 regenerated |
+| Fresh plotting CSV comparisons | 13/13 |
+| Fresh figure candidates | 9/9 rendered |
+| Figure provenance fingerprints | 9/9 in each of the previous and current runs |
+| New versus previously reviewed candidate PNGs | 9/9 exact decoded RGB matches |
+
+The master runner also checked original SAV identity and reconstructed-input lineage, and reported saving the private pipeline report and software inventories. The frozen reference packages were used for validation, not as substitutes for the newly calculated analytical results. No artificial paired regression was fitted. Four candidates matched approved artwork exactly in decoded RGB; five differ in layout/raster details previously reviewed for scientific content. All nine new candidates match their reviewed counterparts. No further visual review was flagged relative to those candidates. Binary Word identity and full-resolution PDF/TIFF equivalence are not claimed. The original approved artwork remains authoritative.
+
+This milestone establishes computational reproducibility of the tested outputs on the authorised machine, with the stated reference packages and installed environments. It is based on maintainer-supplied terminal evidence, not an external replication, a fresh environment installation test or a statement that the study is free of scientific limitations. The complete private run is retained locally; no clinical data, generated tables or figure images were added to GitHub.
+
 ## Source integrity
 
 The initial 34-file source import was verified by comparing Git blob hashes with the original local package. All 34 matched. The 25 recovered R/Python scripts were independently checked against the SHA-256 provenance manifest; all Python sources passed syntax parsing. R execution was not repeated in the repository setup environment because R was unavailable.
 
 ## Outstanding
 
-Real single-command integration and direct candidate comparison, full dependency locking, testing the revised dual-input R wrapper (the underlying R scripts and table wrapper passed on macOS), and study-team release approval. No restricted participant data or result tables are included here.
+Review of the captured environment inventories and version specifications; independent environment recreation/hash locking, optional legacy wrapper compatibility testing, author queries, manuscript consistency and study-team release approval. The validated integrated analysis requires no additional rerun for documentation-only changes. No restricted participant data or result tables are included here.

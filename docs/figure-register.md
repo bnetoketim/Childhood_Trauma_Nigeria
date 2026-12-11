@@ -35,3 +35,7 @@ The available archived figure inputs were separately checked against the frozen 
 ### Local input audit completed — 10 December 2026
 
 The maintainer supplied terminal evidence that all nine local input, PNG and render-script fingerprint sets and all five numerical audits passed: 12 domain and 12 burden proportions with Wilson intervals, three adjusted ORs and profile intervals, 18 pooled contrasts and 96 heatmap cells. No files changed. The approved manuscript artwork remains authoritative; no full-resolution PDF/TIFF identity is claimed.
+
+## Integrated candidate comparison — 11 December 2026
+
+The maintainer reported 9/9 exact decoded RGB matches between the newly calculated integrated candidates and the previously reviewed Stage10B candidates, with both sets of nine provenance fingerprints verified. No additional visual differences were flagged. Approved artwork remains unchanged. This does not imply nine exact matches to the original approved artwork, nor PDF/TIFF equivalence.
