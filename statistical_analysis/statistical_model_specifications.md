@@ -58,7 +58,7 @@ The reported bootstrap percentile limits are obtained using the R procedure defi
 
 ## Multiplicity
 
-For ordered p-values \(p_{(1)}\le\cdots\le p_{(m)}\), the Benjamini–Hochberg adjusted values are
+For ordered p-values \(p_{(1)}\le\cdots\le p_{(m)}\), the Benjamini-Hochberg adjusted values are
 
 $$
 q_{(i)}=\min\left\{1,\min_{j\ge i}\frac{m}{j}p_{(j)}\right\}.
