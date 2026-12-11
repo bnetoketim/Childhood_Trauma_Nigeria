@@ -77,10 +77,18 @@ The maintainer reported successful execution of the fresh reporting runner, incl
 
 The maintained figure-input builder derives the 13 required CSVs for nine figures from reconstructed records and reporting inputs. It compares schemas, ordered labels, flags, and numerical values against archived plotting inputs only after construction. In a preparation test using the archived reconstructed records and archived validated reporting tables as stand-ins, all 13 comparisons passed (numerical relative tolerance 1e-6, absolute tolerance 1e-12). No fresh local report workspace or fresh rendering was available in that test. The renderer now accepts an explicit fresh-input directory with no fallback to archived plotting inputs. The combined fresh local figure run remains pending.
 
+### Local fresh figure generation completed
+
+The maintainer reported a successful fresh-input run: 13/13 newly generated plotting CSVs agreed with archived comparison inputs and all nine candidates rendered, with input mode explicitly reported as fresh. Four decoded RGB comparisons matched the approved references; the other five did not. This establishes the successive SAV-derived computational chain through the figure rendering gate. Direct comparison of fresh and previously reviewed candidates and a single-command execution remain to be completed. No vector/TIFF identity or additional visual acceptance is inferred from the terminal transcript.
+
+## Integrated runner preparation — 11 December 2026
+
+A maintained master entry point orchestrates the four already validated gates in new subdirectories, preflights the installed direct dependencies and recorded R versions, captures actual local environment inventories, checks the reconstruction lineage and final counts, and compares candidate PNGs with the previously reviewed figure run. Python syntax checks and synthetic stub-based orchestration tests passed, including a deliberate failed profile stage which stopped downstream execution. No real R or original SAV was used in these synthetic orchestration tests. The actual single-command local execution is pending. See integrated-pipeline.md.
+
 ## Source integrity
 
 The initial 34-file source import was verified by comparing Git blob hashes with the original local package. All 34 matched. The 25 recovered R/Python scripts were independently checked against the SHA-256 provenance manifest; all Python sources passed syntax parsing. R execution was not repeated in the repository setup environment because R was unavailable.
 
 ## Outstanding
 
-Local fresh figure-input generation and rendering, single-command integration, full dependency locking, testing the revised dual-input R wrapper (the underlying R scripts and table wrapper passed on macOS), and study-team release approval. No restricted participant data or result tables are included here.
+Real single-command integration and direct candidate comparison, full dependency locking, testing the revised dual-input R wrapper (the underlying R scripts and table wrapper passed on macOS), and study-team release approval. No restricted participant data or result tables are included here.

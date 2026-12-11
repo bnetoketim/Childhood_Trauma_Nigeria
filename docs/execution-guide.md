@@ -97,3 +97,7 @@ The original SAV gate passed on macOS on 10 December 2026; see raw-reconstructio
 The local SAV-derived profile-refitting gate passed on 10 December 2026: 145/145 Python and 145/145 independent R comparisons, zero warnings. Continue with [fresh reporting table assembly](fresh-reporting.md) using the successful reconstruction and profile workspaces. The maintained runner requires the same SAV and table environment, generates original R reliability/crude diagnostics afresh and uses the fresh profile results. Frozen display tables are read only for comparison.
 
 The fresh SAV-derived reporting gate passed locally on 10 December 2026. Continue with [fresh figure generation](fresh-figures.md), which requires the figure environment and completed reconstruction/reporting workspaces. Frozen plotting inputs are comparison references only in this mode.
+
+## G. Integrated local execution
+
+All four successive SAV-derived gates have passed on the authorised machine. See [integrated-pipeline.md](integrated-pipeline.md) for the master runner, explicit environment executables, reference inputs, private outputs and candidate comparison. The master orchestration passed synthetic stub tests, but the actual single-command run is not yet verified.

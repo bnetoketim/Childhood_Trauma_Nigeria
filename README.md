@@ -1,7 +1,7 @@
 # Childhood trauma and childhood circumstances in southern Nigeria
 
 **Research software and computational reproducibility repository**  
-Hospital-based clinical epidemiology study | Two independent manuscripts | Private pre-release
+Hospital-based clinical epidemiology study | Two complementary manuscripts from one clinical sample | Private pre-release
 
 This repository preserves the analytical source code and reproducibility documentation for two complementary investigations using the same clinical study sample. The original participant-level data are not distributed.
 
@@ -25,8 +25,8 @@ The study comprised 168 adults (84 psychiatric cases and 84 screen-negative gene
 | Raw-data reconstruction | Original SAV reconstructed on macOS on 10 December 2026; all 168 × 47 values and missingness agree exactly, same row order |
 | Fresh profile refitting | Local SAV-derived model refitting passed on 10 December 2026: 145/145 Python frozen comparisons and 145/145 independent R comparisons; zero warnings |
 | Fresh reporting tables | Local SAV-derived reporting passed: 290/290 assertions, 22/22 byte-identical display CSVs, four Word collections |
-| Fresh figure inputs | Construction test passed all 13 required CSV comparisons using archived records/reporting as test inputs; local fresh rendering pending |
-| Fully automated raw-to-publication workflow | Not yet verified |
+| Fresh figure inputs | Local SAV-derived figure generation passed: 13/13 input comparisons, nine figures rendered, four exact decoded PNG matches to approved artwork; five raster differences remain |
+| Fully automated raw-to-publication workflow | Four successive gates passed locally; single-command runner prepared and tested with synthetic stubs, real integrated run pending |
 | Data access, licence and permanent archive | Subject to study-team and institutional approval |
 
 See the [validation record](docs/validation-record.md) and [release checklist](docs/release-checklist.md) for the distinction between verified results and pending repository work.
@@ -70,7 +70,7 @@ The runner uses authorised extracted or archived figure inputs, saves candidate 
 
 ## Source-to-input reconstruction
 
-The maintained entry point reads an authorised local original SPSS file, reconstructs the analytical input using the archived pre-model logic, and compares all reconstructed values with the frozen reference. See [raw reconstruction gate](docs/raw-reconstruction.md). It does not fit historical paired models or use the frozen reference to construct values. The actual original SAV gate passed on macOS. See [fresh profile refitting](docs/profile-refitting.md) for the next step; this is not yet an end-to-end pipeline.
+The maintained entry point reads an authorised local original SPSS file, reconstructs the analytical input using the archived pre-model logic, and compares all reconstructed values with the frozen reference. See [raw reconstruction gate](docs/raw-reconstruction.md). It does not fit historical paired models or use the frozen reference to construct values. The actual original SAV gate passed on macOS. All four successive SAV-derived gates have passed locally. The [integrated pipeline](docs/integrated-pipeline.md) now orchestrates these gates and compares the new figure candidates against the previously reviewed local run. A real single-command execution remains pending.
 
 ## Repository navigation
 

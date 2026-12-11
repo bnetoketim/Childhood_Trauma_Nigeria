@@ -28,7 +28,9 @@
 - [x] Execute fresh SAV-derived reporting-table assembly including original R bootstrap and crude GLM; 290 assertions and 22 byte comparisons passed, four Word collections regenerated.
 - [x] Consolidate the successive gates from raw reconstruction to validated reporting tables without frozen results used for calculation.
 - [x] Prepare fresh plotting-input construction; 13/13 archived-input comparisons passed in a preparation test.
-- [ ] Execute fresh plotting-input construction and all nine renderings locally.
+- [x] Execute fresh plotting-input construction and all nine renderings locally; 13/13 comparisons passed and nine candidates rendered (maintainer-supplied evidence).
+- [x] Prepare a single-command runner and test sequencing/fail-stop behaviour with synthetic stubs.
+- [ ] Directly compare newly generated candidate PNGs against the previously reviewed local run; review differences if present.
 - [ ] Consolidate and verify a single-command end-to-end run.
 - [ ] Lock the full R and Python environments and verify clean-checkout execution on an authorised machine.
 - [x] Confirm that the revised dual-input table wrapper executes successfully with authorised extracted inputs on macOS.
