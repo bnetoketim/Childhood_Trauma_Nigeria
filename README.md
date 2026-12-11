@@ -9,7 +9,11 @@ Research software supporting two complementary clinical epidemiological investig
 | Childhood trauma and mental health disorders | Associations between Childhood Trauma Questionnaire–Short Form (CTQ-SF) thresholds, cumulative domain burden and psychiatric case status; age- and sex-adjusted unconditional Firth logistic regression. |
 | Family and community correlates of childhood maltreatment | Childhood circumstance distributions and associations with threshold-positive CTQ-SF domains; age-, sex- and clinical-group-adjusted Firth logistic regression in the pooled clinical sample. |
 
-Both investigations use the same study participants. Matching was by age and sex at group level; identifiers assigned subsequently do not represent individually recruited matched pairs. The reported analyses do not use pair-based inference. See [statistical methods](docs/analysis-decisions.md).
+Both investigations use the same study participants. Matching was by age and sex at group level; identifiers assigned subsequently do not represent individually recruited matched pairs. The reported analyses do not use pair-based inference. See the [statistical analysis](statistical_analysis/README.md) directory for detailed analytical definitions, manuscript-specific methods, model equations and independent validation.
+
+## Statistical analysis
+
+The scientific methodology is documented separately from the execution instructions. See [study design](statistical_analysis/study_design.md), [data preprocessing](statistical_analysis/data_preprocessing.md), [case–control methods](statistical_analysis/paper1_statistical_methods.md), [childhood circumstance methods](statistical_analysis/paper2_statistical_methods.md), [model specifications](statistical_analysis/statistical_model_specifications.md) and [statistical validation](statistical_analysis/statistical_validation.md).
 
 ## Reproducibility
 
@@ -56,6 +60,7 @@ This workflow requires authorised access to the study data and comparison files 
 
 | Path | Description |
 | --- | --- |
+| [statistical_analysis/](statistical_analysis/) | Scientific methodology, measurement, model definitions and independent statistical validation |
 | [scripts/](scripts/) | Maintained execution, validation and figure generation entry points |
 | [code/profile_validation/](code/profile_validation/) | Profile-likelihood estimation and independent R validation |
 | [code/additional_models/](code/additional_models/) | Exploratory and sensitivity analyses |
@@ -63,7 +68,7 @@ This workflow requires authorised access to the study data and comparison files 
 | [code/figures/](code/figures/) | Plotting sources and figure-specific validation |
 | [code/historical_base/](code/historical_base/) | Source reconstruction, historical analyses and methodological provenance |
 | [code_manifest.csv](code_manifest.csv) | Archive provenance and SHA-256 fingerprints of original and distributed sources |
-| [docs/](docs/) | Methods, execution, validation, software environment and data governance |
+| [docs/](docs/) | Technical execution, computational provenance, software environment and data governance |
 
 Historical analyses are retained for methodological provenance only. Their superseded paired and Wald-based estimates are not the final reported analyses. The integrated entry point selects the validated methods. See [figure provenance](docs/figure-register.md) for layout adaptations and artwork comparisons.
 

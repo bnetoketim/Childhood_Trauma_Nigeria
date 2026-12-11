@@ -1,5 +1,7 @@
 # Execution guide
 
+For the scientific rationale, measurement rules and model specifications, see [statistical analysis](../statistical_analysis/README.md).
+
 ## Requirements
 
 Use an authorised local machine. Keep all data, references and generated files outside the Git checkout. Every analysis must write to a new private directory. Refer to the [software environment](software-environment.md) for validated versions and package inventories.

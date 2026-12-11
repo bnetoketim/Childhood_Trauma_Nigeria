@@ -33,7 +33,7 @@ The original SAV fingerprint, analytical-input lineage, checkout and dependency 
 | Final psychiatric case-status contrasts | 7/7 | 0 |
 | Total | 145/145 | 0 |
 
-The count includes repeated coefficient contrasts rather than 145 distinct models. Comparison criteria are described in [profile refitting](profile-refitting.md). The earlier reference-based R and table checks also passed on the authorised machine.
+The count includes repeated coefficient contrasts rather than 145 distinct models. Comparison criteria are described in [statistical validation](../statistical_analysis/statistical_validation.md); targeted execution is documented in [profile refitting](profile-refitting.md). The earlier reference-based R and table checks also passed on the authorised machine.
 
 ## Figure validation
 
