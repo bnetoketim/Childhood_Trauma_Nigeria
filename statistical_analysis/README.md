@@ -1,6 +1,6 @@
 # Statistical analysis
 
-The methods documented here describe the implemented final analysis of a hospital-based case–control study of 168 adults in southern Nigeria. They are not a prospectively registered protocol. Both investigations use the same participants.
+The methods documented here describe the implemented final analysis of a hospital-based case-control study of 168 adults in southern Nigeria. They are not a prospectively registered protocol. Both investigations use the same participants.
 
 | Document | Scope |
 | --- | --- |
