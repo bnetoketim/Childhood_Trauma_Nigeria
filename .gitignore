@@ -65,3 +65,6 @@ renv/staging/
 !requirements-figures.txt
 !requirements-table-macos-lock.txt
 .venv_*/
+
+!requirements-figures-macos-lock.txt
+!requirements-r-macos.txt

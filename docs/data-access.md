@@ -1,5 +1,7 @@
 # Data access and confidentiality
 
-No participant-level data are distributed here. Original SPSS data, coded workbook, reconstructed CSV, sorted individual CTQ score files, Prism projects with individual values, and unreviewed intermediate or aggregate outputs must remain in authorised storage outside the repository. Pseudonymisation does not make these clinical and childhood-trauma data anonymous.
+This repository contains analytical code and documentation. Individual clinical records, questionnaires, source datasets, pseudonymised exports, sorted individual CTQ scores and restricted intermediate or aggregate outputs are not distributed. Pseudonymisation does not establish anonymity.
 
-Before sharing any study data, confirm consent, ethics approval and institutional data-sharing requirements with the corresponding author. A data access statement must reflect the actual approved process, not an assumed permission. Do not use GitHub Actions to process restricted data. The local validation runner accepts only a local archive directory and a fresh local output directory outside the repository.
+Access to the study data and comparison materials is subject to the applicable consent, ethics approval, institutional governance and data-protection requirements. Requests should be directed to the study team through the corresponding author, subject to the approved access procedure. No data-sharing permission is implied by availability of this code.
+
+All analysis inputs and outputs must remain in authorised storage outside the repository. Automated GitHub checks must not process restricted research data. See [security guidance](../SECURITY.md).

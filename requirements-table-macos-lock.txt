@@ -1,5 +1,5 @@
-# Reported pip freeze --all, macOS arm64 Python 3.13.7, 10 December 2026.
-# Version inventory, not a hash-locked cross-platform environment.
+# Installed version inventory from integrated execution, 11 December 2026.
+# macOS arm64; Python 3.13.7. Not hash-locked.
 lxml==6.2.1
 numpy==2.3.5
 packaging==26.4

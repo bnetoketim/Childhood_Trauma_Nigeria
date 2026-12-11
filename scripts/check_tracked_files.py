@@ -6,7 +6,8 @@ files = subprocess.check_output(["git", "ls-files", "-z"]).decode("utf-8").split
 exact = {".gitignore", ".gitattributes", "README.md", "SECURITY.md",
          "CONTRIBUTING.md", "CHANGELOG.md", "requirements.txt",
          "requirements-table-test.txt", "requirements-table-macos-lock.txt",
-         "requirements-figures.txt", "code_manifest.csv"}
+         "requirements-figures.txt", "requirements-figures-macos-lock.txt",
+         "requirements-r-macos.txt", "code_manifest.csv"}
 bad = []
 for f in filter(None, files):
     p = PurePosixPath(f)

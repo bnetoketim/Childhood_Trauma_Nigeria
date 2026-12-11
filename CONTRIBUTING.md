@@ -1,7 +1,7 @@
 # Contributing
 
-Use focused branches and review changes against the frozen statistical decisions. Preserve recovered source scripts and their checksums; put adaptations in clearly identified new paths and document their relationship to the archived originals.
+Changes should preserve the documented statistical definitions and reproducibility requirements. Use focused code-only contributions, with a rationale and relevant validation for changes to analytical methods or outputs.
 
-For proposed analytical changes, record the rationale, affected manuscript outputs, comparison to frozen results, and independent validation. Do not change numerical results merely to improve significance. Use code-only pull requests and never include individual data or confidential excerpts.
+Run the static integrity and shell syntax checks in the [execution guide](docs/execution-guide.md). Document source adaptations and update the distributed-source fingerprints when necessary. Analytical changes require appropriate numerical verification.
 
-Before a pull request, run the static source checks and shell syntax checks documented in the execution guide. For any statistical or plotting change, run relevant authorised local tests. Review all staged files for confidentiality. Final public releases require author approval.
+Do not include individual clinical data, confidential excerpts or restricted result files in pull requests or issues. Public releases require study-team approval.

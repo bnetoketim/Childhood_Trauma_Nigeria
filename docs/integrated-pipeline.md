@@ -1,36 +1,46 @@
-# Integrated SAV-to-publication execution
+# Integrated SPSS-to-publication workflow
 
-The four maintained stages have each passed on the authorised local machine. The master runner executes them consecutively in one new private workspace. It uses the same original SAV and existing authorised comparison references; frozen values are used for verification, not as substitutes for newly calculated estimates or plotting data. The previously reviewed Stage10B figure run is a comparison reference only. No paired regression is fitted.
+The master runner executes reconstruction, model fitting, table generation and figure generation in a single new private workspace, followed by comparison with the reviewed figure candidates. Reference data are used for verification, not to construct new estimates.
 
-## Run
+## Required inputs
 
-From a clean repository checkout, with both validated Python virtual environments and R installed:
+- Original SAV file.
+- Authorised base, consistency, addendum and final comparison packages extracted under the reference directory.
+- Authorised figure reference inputs and artwork in the project directory (see [figure register](figure-register.md)).
+- Previously reviewed complete nine-figure run.
+- Validated table and figure Python environments and R installation (see [software environment](software-environment.md)).
 
-    python3 scripts/run_pipeline_local.py \
-      --project-root /private/study \
-      --sav /private/study/original.sav \
-      --references /private/study/R_analysis \
-      --reviewed-figures /private/completed-reviewed-figure-run \
-      --table-python /private/table-env/bin/python \
-      --figure-python /private/figure-env/bin/python \
-      --output /private/new-integrated-run
+## Execution
 
-The references directory must contain the extracted analytical comparison packages required by each maintained stage, and the project root must provide the original figure comparison inputs and approved reference artwork (see fresh-figures.md and figure-register.md). Specify the previously scientifically reviewed complete nine-figure run, not an arbitrary or failed latest directory. The runner checks a clean checkout, direct Python dependency versions, R 4.6.1, foreign 0.8.91 and logistf 1.26.1 before creating the workspace. It does not install or alter dependencies.
+From a clean checkout:
 
-## Outputs and acceptance
+```bash
+/path/to/table-env/bin/python scripts/run_pipeline_local.py \
+  --project-root /path/to/authorised-study \
+  --sav /path/to/original.sav \
+  --references /path/to/comparison-files \
+  --reviewed-figures /path/to/reviewed-figure-run \
+  --table-python /path/to/table-env/bin/python \
+  --figure-python /path/to/figure-env/bin/python \
+  --output /path/to/new-integrated-run
+```
 
-- 01_reconstruction: 168 x 47 analytical input, exact agreement with the frozen reference.
-- 02_profiles: 145 fresh Python comparisons, 145 independent R comparisons, zero recorded R warnings.
-- 03_reporting: 290 assertions, 22 identical display CSVs, four regenerated Word table collections.
-- 04_figures: 13 fresh plotting input comparisons, nine renders.
-- environment: actual Python inventories and platform/version, R session/package inventory and Git commit.
-- pipeline_report.json: stage status, lineage and count checks, candidate comparison summary.
-- candidate_comparison.json: decoded RGB identity between new and previously reviewed candidate PNGs.
+The runner checks the checkout, installed direct dependencies and R versions. It records source and analytical-input fingerprints, stops on failed checks, and retains the private workspace for authorised inspection. It does not install packages or modify source files.
 
-A failing gate stops subsequent execution and retains the private workspace. Candidate comparison checks the input, PNG and render-script fingerprints of both runs, requires the same reference and render-script hashes, and checks decoded RGB identity. A non-identical candidate is flagged for further visual review, not counted as automatic visual acceptance or an analytical error. No PDF/TIFF binary equivalence is claimed. Original artwork remains authoritative. All output directories contain or may contain confidential data; never commit them, even to private branches.
+## Outputs
 
-The orchestrator first passed syntax and synthetic stub-based success/fail-stop tests. The actual master invocation subsequently passed on the authorised macOS machine on 11 December 2026, using commit `2e6d16f6cebc5838cf993314559ce622cf09a94d`. All four computational gates and nine candidate-to-candidate decoded RGB comparisons passed. The supplied terminal transcript reported a clean checkout, successful environment and tracked-file checks, identical SAV-derived analytical records, all 145 Python and 145 R comparisons (zero recorded warnings), all 290 table assertions, 22 byte-identical display CSVs, four Word collections, 13 plotting-input comparisons and nine rendered figures. Both sets of nine figure fingerprints passed. All nine new candidate PNGs exactly matched the previously reviewed candidates; no additional visual review was flagged. The approved artwork is unchanged. This is maintainer-reported local execution, not independent external replication. Environment captures do not constitute hash-locked cross-platform installation specifications. The repository remains a private pre-release; governance and study-team approval are separate release requirements.
+| Output | Contents |
+| --- | --- |
+| 01_reconstruction | Reconstructed analytical records and diagnostic checks |
+| 02_profiles | Fresh estimates and independent R validation |
+| 03_reporting | Reporting inputs, display CSVs and Word table collections |
+| 04_figures | Fresh plotting inputs and figure candidates |
+| environment | Python package inventories, platform and R session/package information, Git commit |
+| pipeline_report.json | Stage results, lineage and validation summary |
+| candidate_comparison.json | Candidate PNG comparison results |
 
-## Validation baseline
+## Validation and scope
 
-Retain the successful private run directory and its pipeline report, comparison report and environment inventory together with the authorised source/reference packages. Use the tested commit for precise provenance. No further comprehensive rerun is required simply to update documentation. A materially changed analysis or newly installed environment should be validated again. Four candidates are pixel-identical to approved artwork; the other five were accepted for scientific content in the earlier visual review. The nine exact matches concern the previously reviewed candidates, not nine exact matches to the original approved artwork. Full-resolution PDF/TIFF equivalence and independent environment recreation are not established.
+The integrated execution passed on 11 December 2026 using commit `2e6d16f6cebc5838cf993314559ce622cf09a94d`. All four computational stages passed, including 145 Python and 145 independent R comparisons, 290 table assertions, 22 identical display CSVs, four Word collections, 13 plotting inputs and nine figures. All nine decoded PNGs matched the previously reviewed candidates. The source file remained unchanged. See [validation record](validation-record.md).
+
+The tested commit identifies the exact computational baseline. Subsequent editorial changes are documented in the [changelog](../CHANGELOG.md). Authorised comparison packages remain necessary for verification. Independent installation on a new machine and binary Word/PDF/TIFF equivalence have not been established. All outputs are restricted local files and must not be committed.

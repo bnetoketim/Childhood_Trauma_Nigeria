@@ -1,8 +1,10 @@
-# Known executed core versions (Python 3.13.5); other versions to be confirmed
+# Core direct dependencies across the two validated environments.
+# Use the separate environment specifications for integrated execution.
+numpy==2.3.5
 pandas==2.2.3
 scipy==1.17.0
 statsmodels==0.14.6
-numpy
-matplotlib
-Pillow
-python-docx
+matplotlib==3.10.8
+Pillow==12.3.0
+cmcrameri==1.9
+python-docx==1.2.0
