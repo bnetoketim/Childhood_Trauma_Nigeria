@@ -6,7 +6,7 @@ R foreign reads the original SAV with value labels disabled. The restricted expo
 
 ## CTQ-SF
 
-The ordered 28-item source block is coded 0–4. The substantive scoring adds one to each code and reverses items 2, 5, 7, 13, 19, 26 and 28 using 6 minus the resulting score. Positions below use one-based indexing within that block.
+The ordered 28-item source block is coded 0-4. The substantive scoring adds one to each code and reverses items 2, 5, 7, 13, 19, 26 and 28 using 6 minus the resulting score. Positions below use one-based indexing within that block.
 
 | Domain | Code | Item positions | Study threshold |
 | --- | --- | --- | ---: |
@@ -16,7 +16,7 @@ The ordered 28-item source block is coded 0–4. The substantive scoring adds on
 | Physical neglect | PN | 1, 2, 4, 6, 26 | ≥9 |
 | Emotional neglect | EN | 5, 7, 13, 19, 28 | ≥14 |
 
-Domain scores sum five items (5–25). Binary flags indicate score at or above the specified threshold. The total is the sum of 25 substantive items (25–125); the composite is any positive flag and burden is the number of positive domains (0–5), not the number of events. The post-hoc four-domain definition excludes PN. Computed scores and grades are audited against stored codes; flags, composite and burden must agree. Stored severity codes do not replace item-derived scores.
+Domain scores sum five items (5-25). Binary flags indicate score at or above the specified threshold. The total is the sum of 25 substantive items (25-125); the composite is any positive flag and burden is the number of positive domains (0–5), not the number of events. The post-hoc four-domain definition excludes PN. Computed scores and grades are audited against stored codes; flags, composite and burden must agree. Stored severity codes do not replace item-derived scores.
 
 GHQ-12 totals count recorded item codes ≥2, only when all 12 responses are present; the control totals must be below 4. The minimisation/denial index counts code 4 at source positions 10, 16 and 22, only when all three are present. Neither index is an adjustment variable in the final regressions.
 
@@ -49,7 +49,7 @@ Three zero household-size values are excluded only for that factor (165 availabl
 
 ## Missingness and reliability
 
-Substantive CTQ items must be finite and within 1–5. Domain flags and model covariates are complete in the validated dataset. GHQ and denial totals remain missing when any constituent response is missing; no item prorating or multiple imputation is performed. Models use complete observations for their outcome, contrast and adjustment variables, with category-specific sample restrictions.
+Substantive CTQ items must be finite and within 1-5. Domain flags and model covariates are complete in the validated dataset. GHQ and denial totals remain missing when any constituent response is missing; no item prorating or multiple imputation is performed. Models use complete observations for their outcome, contrast and adjustment variables, with category-specific sample restrictions.
 
 Cronbach's alpha is calculated for each five-item domain in the full sample and each clinical group. Reported intervals use the original R procedure: seed 20261206, 1,000 participant-level bootstrap resamples per domain/group, 2.5th and 97.5th percentiles, with undefined resample estimates omitted. Negative limits are retained. Python reconstruction bootstrap estimates are diagnostics, not the reported R intervals. Low physical-neglect reliability, particularly in cases, motivates a post-hoc four-domain sensitivity analysis without removing PN from the primary definition.
 
