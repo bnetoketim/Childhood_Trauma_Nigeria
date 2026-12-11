@@ -4,7 +4,7 @@
 
 The study comprises 84 psychiatric cases and 84 general outpatient controls matched at group level by age and sex. Recorded identifiers serve as record-linkage keys, not individual matching strata.
 
-The CTQ-SF is scored from the 25 substantive items. The five binary domain indicators use the study thresholds: physical abuse ≥9, emotional abuse ≥12, sexual abuse ≥8, physical neglect ≥9 and emotional neglect ≥14. The composite outcome indicates at least one threshold-positive domain. Domain burden counts threshold-positive domains (0–5), not distinct traumatic events; the substantive total score ranges from 25 to 125.
+The CTQ-SF is scored from the 25 substantive items. The five binary domain indicators use the study thresholds: physical abuse ≥9, emotional abuse ≥12, sexual abuse ≥8, physical neglect ≥9 and emotional neglect ≥14. The composite outcome indicates at least one threshold-positive domain. Domain burden counts threshold-positive domains (0-5), not distinct traumatic events; the substantive total score ranges from 25 to 125.
 
 ## Psychiatric case status
 
@@ -16,6 +16,6 @@ The pooled clinical-sample analysis describes 14 childhood circumstances and est
 
 ## Inference and limitations
 
-Principal Firth estimates use penalised profile-likelihood confidence intervals and penalised likelihood-ratio p-values. Benjamini–Hochberg correction is applied within the defined families: five separate domains, five mutually adjusted domains, 18 principal circumstance contrasts, 90 exploratory domain contrasts and 18 four-domain circumstance contrasts. Confidence intervals are pointwise; descriptive proportions use Wilson intervals. Crude ordinary logistic regression estimates use Wald intervals.
+Principal Firth estimates use penalised profile-likelihood confidence intervals and penalised likelihood-ratio p-values. Benjamini-Hochberg correction is applied within the defined families: five separate domains, five mutually adjusted domains, 18 principal circumstance contrasts, 90 exploratory domain contrasts and 18 four-domain circumstance contrasts. Confidence intervals are pointwise; descriptive proportions use Wilson intervals. Crude ordinary logistic regression estimates use Wald intervals.
 
 Physical neglect is retained in the primary five-domain definition despite limited internal consistency; the four-domain definition is a sensitivity analysis. Clinic-selected retrospective reports and associations do not establish population prevalence, causal effects or prospective risks. The two manuscripts share one sample. Historical pair-ID models and alternative Wald-based Firth outputs are not part of the final analysis.
