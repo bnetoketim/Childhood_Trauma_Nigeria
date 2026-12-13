@@ -1,6 +1,6 @@
 # Childhood trauma and childhood circumstances in southern Nigeria
 
-Research software supporting two complementary clinical epidemiological investigations based on a hospital-based case–control study of 168 adults (84 psychiatric cases and 84 general outpatient controls).
+Research software supporting two complementary clinical epidemiological investigations based on a hospital-based case-control study of 168 adults (84 psychiatric cases and 84 general outpatient controls).
 
 ## Research scope
 
@@ -28,7 +28,7 @@ The integrated workflow reconstructs the analytical dataset from the original SP
 | Figure inputs and rendering | 13/13 plotting CSV comparisons; nine figures generated |
 | Figure reproducibility | Nine decoded PNGs identical to previously reviewed candidates |
 
-The complete workflow was executed on an authorised macOS arm64 machine on 11 December 2026. See the [validation record](docs/validation-record.md) for the tested commit, scope and limitations.
+The complete workflow was executed on an authorised macOS arm64 machine. See the [validation record](docs/validation-record.md) for the tested commit, scope and limitations.
 
 ## Installation and execution
 
