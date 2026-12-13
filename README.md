@@ -6,7 +6,7 @@ Research software supporting two complementary clinical epidemiological investig
 
 | Investigation | Analysis |
 | --- | --- |
-| Childhood trauma and mental health disorders | Associations between Childhood Trauma Questionnaire–Short Form (CTQ-SF) thresholds, cumulative domain burden and psychiatric case status; age- and sex-adjusted unconditional Firth logistic regression. |
+| Childhood trauma and mental health disorders | Associations between Childhood Trauma Questionnaire-Short Form (CTQ-SF) thresholds, cumulative domain burden and psychiatric case status; age- and sex-adjusted unconditional Firth logistic regression. |
 | Family and community correlates of childhood maltreatment | Childhood circumstance distributions and associations with threshold-positive CTQ-SF domains; age-, sex- and clinical-group-adjusted Firth logistic regression in the pooled clinical sample. |
 
 Both investigations use the same study participants. Matching was by age and sex at group level; identifiers assigned subsequently do not represent individually recruited matched pairs. The reported analyses do not use pair-based inference. See the [statistical analysis](statistical_analysis/README.md) directory for detailed analytical definitions, manuscript-specific methods, model equations and independent validation.
