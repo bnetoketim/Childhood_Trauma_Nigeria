@@ -13,7 +13,7 @@ Both investigations use the same study participants. Matching was by age and sex
 
 ## Statistical analysis
 
-The scientific methodology is documented separately from the execution instructions. See [study design](statistical_analysis/study_design.md), [data preprocessing](statistical_analysis/data_preprocessing.md), [case–control methods](statistical_analysis/paper1_statistical_methods.md), [childhood circumstance methods](statistical_analysis/paper2_statistical_methods.md), [model specifications](statistical_analysis/statistical_model_specifications.md) and [statistical validation](statistical_analysis/statistical_validation.md).
+The scientific methodology is documented separately from the execution instructions. See [study design](statistical_analysis/study_design.md), [data preprocessing](statistical_analysis/data_preprocessing.md), [Primary analysis (Paper 1)](statistical_analysis/primary_analysis_statistical_methods.md), [Secondary analysis (Paper 2)](statistical_analysis/secondary_analysis_statistical_methods.md), [model specifications](statistical_analysis/statistical_model_specifications.md) and [statistical validation](statistical_analysis/statistical_validation.md).
 
 ## Reproducibility
 

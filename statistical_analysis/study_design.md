@@ -13,4 +13,4 @@ The reconstructed dataset contains 168 records and 47 variables. Substantive CTQ
 
 CTQ thresholds operationalise reported abuse and neglect, not independently verified events or diagnoses. Case status represents clinical grouping rather than incident disease. Both manuscripts share one sample, with a fixed clinical-group composition. The pooled and clinic-stratified analyses do not estimate population prevalence or prospective risk. Retrospective reporting, selection, residual confounding and measurement limitations constrain interpretation; neither investigation establishes causal effects.
 
-See [preprocessing](data_preprocessing.md), [case-status methods](paper1_statistical_methods.md) and [circumstance methods](paper2_statistical_methods.md).
+See [preprocessing](data_preprocessing.md), [primary analysis (Paper 1)](primary_analysis_statistical_methods.md) and [secondary analysis (Paper 2)](secondary_analysis_statistical_methods.md).

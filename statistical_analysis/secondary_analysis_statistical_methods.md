@@ -1,4 +1,4 @@
-# Family and community correlates of childhood maltreatment
+# Secondary analysis (Paper 2): Family and community correlates of childhood maltreatment
 
 ## Objective and sample
 

@@ -1,13 +1,13 @@
 # Statistical analysis
 
-The methods documented here describe the implemented final analysis of a hospital-based case-control study of 168 adults in southern Nigeria. They are not a prospectively registered protocol. Both investigations use the same participants.
+The methods documented here describe the implemented final analysis of a hospital-based case-control study of 168 adults in southern Nigeria. They are not a prospectively registered protocol. Both investigations use the same participants. The primary and secondary analysis labels distinguish the two investigations, not the hierarchy of statistical models within either investigation.
 
 | Document | Scope |
 | --- | --- |
 | [Study design](study_design.md) | Analytical population, group matching and interpretation |
 | [Data preprocessing](data_preprocessing.md) | CTQ-SF and GHQ-12 scoring, variable coding, missingness and reliability |
-| [Psychiatric case-status analysis](paper1_statistical_methods.md) | Primary, secondary, exploratory and sensitivity models |
-| [Childhood circumstance analysis](paper2_statistical_methods.md) | Descriptive and adjusted category contrasts |
+| [Primary analysis (Paper 1): Psychiatric case status](primary_analysis_statistical_methods.md) | Primary, secondary, exploratory and sensitivity models |
+| [Secondary analysis (Paper 2): Childhood circumstances](secondary_analysis_statistical_methods.md) | Descriptive and adjusted category contrasts |
 | [Statistical model specifications](statistical_model_specifications.md) | Firth estimation, profile inference, reliability and multiplicity |
 | [Statistical validation](statistical_validation.md) | Numerical tolerances, independent R fitting and computational verification |
 

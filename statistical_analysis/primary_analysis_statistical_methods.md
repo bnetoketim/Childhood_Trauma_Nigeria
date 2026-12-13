@@ -1,4 +1,4 @@
-# Childhood trauma and psychiatric case status
+# Primary analysis (Paper 1): Childhood trauma and psychiatric case status
 
 ## Objective and estimand
 
